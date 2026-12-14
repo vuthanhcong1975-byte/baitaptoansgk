@@ -9,21 +9,6 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/site.css">
-<style>
-.grade-tabs{display:flex;gap:10px;margin:18px auto 0;max-width:1100px;padding:0 16px}
-.gtab{font:inherit;font-weight:800;border:1.5px solid #c4b0f5;background:#fff;color:#6b4fbb;padding:10px 22px;border-radius:999px;cursor:pointer}
-.gtab.on{background:#6b4fbb;color:#fff;border-color:#6b4fbb}
-</style>
-<script>
-(function(){
-  function show(g){
-    document.querySelectorAll('.gpanel').forEach(function(p){p.hidden=(p.id!==g);});
-    document.querySelectorAll('.gtab').forEach(function(b){b.classList.toggle('on',b.dataset.g===g);});
-    document.querySelectorAll('.g10-only').forEach(function(e){e.hidden=(g!=='g10');});
-  }
-  document.querySelectorAll('.gtab').forEach(function(b){b.addEventListener('click',function(){show(b.dataset.g);});});
-})();
-</script>
 </head>
 <body>
 <header class="topbar"><div class="topbar-in">
@@ -33,21 +18,25 @@
 <section class="hero"><div class="hero-in">
   <div class="hero-top">
     <span class="eyebrow">Toán · Kết nối tri thức</span>
-    <span class="dedic-hero">Dành riêng cho <b>Sony Ngọc Liên</b></span>
   </div>
-  <h1>Bài giảng trực quan, dễ hiểu, dễ nhớ</h1>
-  <p>Lý thuyết bám sát SGK, được diễn đạt lại ngắn gọn. Ví dụ và hình vẽ được thiết kế để bạn tự kéo, tự thử và tự kiểm tra.</p>
-  <nav class="chap-nav g10-only" aria-label="Chọn chương">
-    <a href="#chuong1">Chương 1</a><a href="#chuong2">Chương 2</a><a href="#chuong3">Chương 3</a><a href="#chuong4">Chương 4</a>
-  </nav>
+  <h1>Tóm tắt lý thuyết, Giải bài tập theo quy trình từng bước</h1>
+  <p>Đảm bảo hiểu kỹ khi giải bài tập</p>
+  <nav class="chap-nav" aria-label="Chọn lớp"><a href="#lop1">Lớp 1</a><a href="#lop2">Lớp 2</a><a href="#lop3">Lớp 3</a><a href="#lop4">Lớp 4</a><a href="#lop5">Lớp 5</a><a href="#lop6">Lớp 6</a><a href="#lop7">Lớp 7</a><a href="#lop8">Lớp 8</a><a href="#lop9">Lớp 9</a><a href="#lop10">Lớp 10</a><a href="#lop11">Lớp 11</a><a href="#lop12">Lớp 12</a></nav>
 </div></section>
 
-<nav class="grade-tabs" aria-label="Chọn lớp"><button class="gtab" data-g="g1" type="button">Lớp 1</button><button class="gtab on" data-g="g10" type="button">Lớp 10</button></nav>
 <main class="main">
-<div class="gpanel" id="g1" hidden>
+<div id="lop1" class="grade-sec">
 <section class="chapter"><h2>Toán lớp 1 · Tập một</h2><p class="muted">Kết nối tri thức. Các bài khác sẽ được thêm dần.</p><a class="lesson" href="lop1/bai1-cac-so-0-5.html"><span class="badge">Bài 1</span> Các số 0, 1, 2, 3, 4, 5</a></section>
 </div>
-<div class="gpanel" id="g10">
+<div id="lop2" class="grade-sec"><section class="chapter"><h2>Lớp 2</h2><p class="muted">Đang chuẩn bị.</p></section></div>
+<div id="lop3" class="grade-sec"><section class="chapter"><h2>Lớp 3</h2><p class="muted">Đang chuẩn bị.</p></section></div>
+<div id="lop4" class="grade-sec"><section class="chapter"><h2>Lớp 4</h2><p class="muted">Đang chuẩn bị.</p></section></div>
+<div id="lop5" class="grade-sec"><section class="chapter"><h2>Lớp 5</h2><p class="muted">Đang chuẩn bị.</p></section></div>
+<div id="lop6" class="grade-sec"><section class="chapter"><h2>Lớp 6</h2><p class="muted">Đang chuẩn bị.</p></section></div>
+<div id="lop7" class="grade-sec"><section class="chapter"><h2>Lớp 7</h2><p class="muted">Đang chuẩn bị.</p></section></div>
+<div id="lop8" class="grade-sec"><section class="chapter"><h2>Lớp 8</h2><p class="muted">Đang chuẩn bị.</p></section></div>
+<div id="lop9" class="grade-sec"><section class="chapter"><h2>Lớp 9</h2><p class="muted">Đang chuẩn bị.</p></section></div>
+<div id="lop10" class="grade-sec">
 
   <div class="chapter" id="chuong1"><h2>Chương I · Mệnh đề và tập hợp</h2><span class="count">2 bài</span></div>
   <div class="grid">
@@ -84,6 +73,8 @@
     </ul>
   </div>
 </div>
+<div id="lop11" class="grade-sec"><section class="chapter"><h2>Lớp 11</h2><p class="muted">Đang chuẩn bị.</p></section></div>
+<div id="lop12" class="grade-sec"><section class="chapter"><h2>Lớp 12</h2><p class="muted">Đang chuẩn bị.</p></section></div>
 </main>
 
 <footer class="site">
