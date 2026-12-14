@@ -125,3 +125,5 @@ a.lesson.lcard:hover{transform:translateY(-2px);background:#d3dbe5;box-shadow:no
 .ltx{display:flex;flex-direction:column;gap:4px;min-width:0}
 .lchap{font-size:.82rem;color:#4b5563}
 .lt{font-size:1rem;font-weight:700;color:var(--ink);line-height:1.35}
+.problem img{display:block;max-width:100%;height:auto;margin:8px auto 0;border-radius:10px}
+.problem{overflow:hidden}
