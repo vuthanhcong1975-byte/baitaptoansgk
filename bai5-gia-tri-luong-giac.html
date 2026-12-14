@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f8f6fd;--card:#fff;--ink:#1d2330;--mute:#6b7280;--line:#e4e1d8;--accent:#1a4be0;--accent2:#eef3ff;--T:#15803d;--F:#b91c1c;--A:#2563eb;--B:#ea580c;--warn:#fff7e0;--warnb:#f0b429;--hook:#f4effd;--hookb:#1a4be0}
+:root{--bg:#fbf7ee;--card:#fff;--ink:#1d2640;--mute:#6b6456;--line:#e4e1d8;--accent:#1d2640;--accent2:#f3ecdc;--T:#1d2640;--F:#b4432a;--A:#1d2640;--B:#b4432a;--warn:#f3ecdc;--warnb:#c9a46a;--hook:#f3ecdc;--hookb:#1d2640}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:"Be Vietnam Pro",system-ui,sans-serif;line-height:1.6;font-size:16px}
 .wrap{max-width:780px;margin:0 auto;padding:28px 18px 60px}
@@ -34,7 +34,7 @@ p{margin:8px 0}
 .ro{border-radius:12px;padding:10px;text-align:center;background:#fafaf7;border:1px solid var(--line)}
 .ro .k{font-size:13px;color:var(--mute)}
 .ro .v{font-size:18px;font-weight:700;margin-top:2px}
-.ro.s{border-color:#93c5fd}.ro.c{border-color:#fdba74}
+.ro.s{border-color:#b8c3d9}.ro.c{border-color:#d8ccb3}
 .ro .v.und{font-size:14px;color:var(--F);font-weight:600}
 .big{font-size:20px;font-weight:700;text-align:center;margin:6px 0 0}
 table{width:100%;border-collapse:collapse;margin:10px 0;font-size:15px}
@@ -229,22 +229,22 @@ function renderPlane(){
   const arcX=cx+40*x, arcY=cy-40*y;
   const svg=`
   <path d="M40 200 A160 160 0 0 1 360 200" fill="none" stroke="#c9c6bb" stroke-width="2"/>
-  <line x1="30" y1="200" x2="372" y2="200" stroke="#9ca3af" stroke-width="1.5"/>
-  <line x1="200" y1="200" x2="200" y2="26" stroke="#9ca3af" stroke-width="1.5"/>
-  <text x="366" y="216" font-size="13" fill="#6b7280">x</text>
-  <text x="206" y="34" font-size="13" fill="#6b7280">y</text>
-  <text x="188" y="214" font-size="13" fill="#6b7280">O</text>
-  <text x="352" y="216" font-size="12" fill="#6b7280">1</text>
-  <text x="192" y="52" font-size="12" fill="#6b7280">1</text>
-  <line x1="${mx}" y1="${my}" x2="${mx}" y2="200" stroke="#2563eb" stroke-width="2" stroke-dasharray="5 4"/>
-  <line x1="${mx}" y1="${my}" x2="200" y2="${my}" stroke="#ea580c" stroke-width="2" stroke-dasharray="5 4"/>
-  <line x1="200" y1="200" x2="${mx}" y2="${my}" stroke="#1a4be0" stroke-width="3"/>
-  ${A>0&&A<180?`<path d="M ${cx+40} ${cy} A 40 40 0 0 0 ${arcX} ${arcY}" fill="none" stroke="#1a4be0" stroke-width="1.5"/>`:''}
-  <text x="${cx+48}" y="${cy-8}" font-size="14" fill="#1a4be0" font-weight="700">α</text>
-  <circle cx="${mx}" cy="${my}" r="6.5" fill="#1a4be0"/>
-  <text x="${mx+8}" y="${my-8}" font-size="14" fill="#1d2330" font-weight="700">M(${dec(x)}; ${dec(y)})</text>
-  <text x="${(mx+200)/2-22}" y="216" font-size="12" fill="#2563eb" font-weight="600">cos α</text>
-  <text x="206" y="${(my+200)/2+4}" font-size="12" fill="#ea580c" font-weight="600">sin α</text>
+  <line x1="30" y1="200" x2="372" y2="200" stroke="#8f8778" stroke-width="1.5"/>
+  <line x1="200" y1="200" x2="200" y2="26" stroke="#8f8778" stroke-width="1.5"/>
+  <text x="366" y="216" font-size="13" fill="#6b6456">x</text>
+  <text x="206" y="34" font-size="13" fill="#6b6456">y</text>
+  <text x="188" y="214" font-size="13" fill="#6b6456">O</text>
+  <text x="352" y="216" font-size="12" fill="#6b6456">1</text>
+  <text x="192" y="52" font-size="12" fill="#6b6456">1</text>
+  <line x1="${mx}" y1="${my}" x2="${mx}" y2="200" stroke="#1d2640" stroke-width="2" stroke-dasharray="5 4"/>
+  <line x1="${mx}" y1="${my}" x2="200" y2="${my}" stroke="#b4432a" stroke-width="2" stroke-dasharray="5 4"/>
+  <line x1="200" y1="200" x2="${mx}" y2="${my}" stroke="#1d2640" stroke-width="3"/>
+  ${A>0&&A<180?`<path d="M ${cx+40} ${cy} A 40 40 0 0 0 ${arcX} ${arcY}" fill="none" stroke="#1d2640" stroke-width="1.5"/>`:''}
+  <text x="${cx+48}" y="${cy-8}" font-size="14" fill="#1d2640" font-weight="700">α</text>
+  <circle cx="${mx}" cy="${my}" r="6.5" fill="#1d2640"/>
+  <text x="${mx+8}" y="${my-8}" font-size="14" fill="#1d2640" font-weight="700">M(${dec(x)}; ${dec(y)})</text>
+  <text x="${(mx+200)/2-22}" y="216" font-size="12" fill="#1d2640" font-weight="600">cos α</text>
+  <text x="206" y="${(my+200)/2+4}" font-size="12" fill="#b4432a" font-weight="600">sin α</text>
   `;
   $('#plane').innerHTML=svg;
   $('#angLabel').innerHTML=`α = ${A}°`;
@@ -290,16 +290,16 @@ $('#ang2').addEventListener('input',renderBu);
 function scene(el,pts){
   const cx=200,cy=200,R=160;
   let s=`<path d="M40 200 A160 160 0 0 1 360 200" fill="none" stroke="#c9c6bb" stroke-width="2"/>
-  <line x1="30" y1="200" x2="372" y2="200" stroke="#9ca3af" stroke-width="1.5"/>
-  <line x1="200" y1="200" x2="200" y2="26" stroke="#9ca3af" stroke-width="1.5"/>
-  <text x="366" y="216" font-size="13" fill="#6b7280">x</text><text x="206" y="34" font-size="13" fill="#6b7280">y</text><text x="188" y="214" font-size="13" fill="#6b7280">O</text>`;
+  <line x1="30" y1="200" x2="372" y2="200" stroke="#8f8778" stroke-width="1.5"/>
+  <line x1="200" y1="200" x2="200" y2="26" stroke="#8f8778" stroke-width="1.5"/>
+  <text x="366" y="216" font-size="13" fill="#6b6456">x</text><text x="206" y="34" font-size="13" fill="#6b6456">y</text><text x="188" y="214" font-size="13" fill="#6b6456">O</text>`;
   pts.forEach(p=>{
     const {x,y}=coords(p.a); const mx=cx+R*x, my=cy-R*y;
     s+=`<line x1="${mx}" y1="${my}" x2="${mx}" y2="200" stroke="${p.c}" stroke-width="1.5" stroke-dasharray="5 4"/>
     <line x1="${mx}" y1="${my}" x2="200" y2="${my}" stroke="${p.c}" stroke-width="1.5" stroke-dasharray="5 4"/>
     <line x1="200" y1="200" x2="${mx}" y2="${my}" stroke="${p.c}" stroke-width="3"/>
     <circle cx="${mx}" cy="${my}" r="6.5" fill="${p.c}"/>
-    <text x="${mx+8}" y="${my-8}" font-size="14" fill="#1d2330" font-weight="700">${p.l}</text>`;
+    <text x="${mx+8}" y="${my-8}" font-size="14" fill="#1d2640" font-weight="700">${p.l}</text>`;
   });
   el.innerHTML=s;
 }
@@ -311,14 +311,14 @@ function dgm(a){
 function renderTrap(){
   const k=+$('#trapK').value/100;
   const a1=Math.asin(k)*180/Math.PI, a2=180-a1;
-  scene($('#trapSvg'),[{a:a1,c:'#1a4be0',l:'M₁'},{a:a2,c:'#ea580c',l:'M₂'}]);
+  scene($('#trapSvg'),[{a:a1,c:'#1d2640',l:'M₁'},{a:a2,c:'#b4432a',l:'M₂'}]);
   const ks=k.toFixed(2).replace('.',',');
   $('#trapTxt').innerHTML=`sin x = ${ks} → x₁ ≈ ${dgm(a1)}, x₂ ≈ ${dgm(a2)}`+(k===1?' (trùng nhau)':'');
 }
 function renderSin(){
   const k=+$('#sinK').value/100;
   const a=180-Math.asin(k)*180/Math.PI;
-  scene($('#sinSvg'),[{a:a,c:'#2563eb',l:'M'}]);
+  scene($('#sinSvg'),[{a:a,c:'#1d2640',l:'M'}]);
   const c=-Math.sqrt(1-k*k), t=k/c;
   $('#sinTxt').innerHTML=`sin α = ${k.toFixed(2).replace('.',',')} → α ≈ ${dgm(a)} · cos α ≈ ${dec(c)} · tan α ≈ ${dec(t)}`;
 }

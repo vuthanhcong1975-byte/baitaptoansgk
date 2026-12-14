@@ -9,9 +9,9 @@
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#f8f6fd; --card:#fff; --ink:#1c2230; --muted:#5f6675; --line:#e3e0d7;
-  --accent:#1a4be0; --accent-bg:#eef3ff;
-  --T:#15803d; --Tbg:#dcf5e4; --F:#b42318; --Fbg:#fde4e1; --warn:#b7791f; --warnbg:#fdf3dc;
+  --bg:#fbf7ee; --card:#fff; --ink:#1d2640; --muted:#6b6456; --line:#e3e0d7;
+  --accent:#1d2640; --accent-bg:#f3ecdc;
+  --T:#1d2640; --Tbg:#ece4d2; --F:#b4432a; --Fbg:#f6e3dc; --warn:#8a5a2b; --warnbg:#f3ecdc;
   --font:"Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
 }
 *{box-sizing:border-box}
@@ -30,7 +30,7 @@ section.step{background:var(--card);border:1px solid var(--line);border-radius:1
 .row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:8px 0}
 .btn{font:inherit;font-weight:700;padding:9px 14px;border-radius:12px;border:2px solid var(--line);background:#fff;cursor:pointer}
 .btn.on{background:var(--accent);border-color:var(--accent);color:#fff}
-.btn:focus-visible,input[type=range]:focus-visible{outline:3px solid #9bb4f7;outline-offset:2px}
+.btn:focus-visible,input[type=range]:focus-visible{outline:3px solid #b8c3d9;outline-offset:2px}
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 @media (max-width:560px){.grid2{grid-template-columns:1fr}}
 .card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px}
@@ -47,7 +47,7 @@ input[type=range]{width:100%;accent-color:var(--accent)}
 table.tt{width:100%;border-collapse:collapse;font-size:.94rem;margin-top:8px}
 table.tt th,table.tt td{padding:8px;border-bottom:1px solid var(--line);text-align:center;font-variant-numeric:tabular-nums}
 table.tt th{color:var(--muted);font-weight:600;font-size:.85rem}
-tr.best td{background:#dcf5e4;font-weight:800;color:#15803d}
+tr.best td{background:#ece4d2;font-weight:800;color:#1d2640}
 .reveal{font:inherit;font-weight:700;font-size:.92rem;padding:7px 12px;border-radius:10px;border:1px solid var(--accent);background:#fff;color:var(--accent);cursor:pointer;margin-top:6px}
 .ans{margin-top:8px;padding:10px 12px;border-radius:10px;background:#f3f1ea;font-size:.95rem}
 .ans[hidden]{display:none}
@@ -177,18 +177,18 @@ function plane(cons,xmin,xmax,ymin,ymax){
   let out=`<svg viewBox="0 0 ${W} ${H}" class="plane" role="img" aria-label="Miền nghiệm của hệ">`;
   for(let x=Math.ceil(xmin);x<=xmax;x++) out+=`<line x1="${sx(x)}" y1="${sy(ymin)}" x2="${sx(x)}" y2="${sy(ymax)}" stroke="#eeece5"/>`;
   for(let y=Math.ceil(ymin);y<=ymax;y++) out+=`<line x1="${sx(xmin)}" y1="${sy(y)}" x2="${sx(xmax)}" y2="${sy(y)}" stroke="#eeece5"/>`;
-  out+=`<line x1="${sx(0)}" y1="${sy(ymin)}" x2="${sx(0)}" y2="${sy(ymax)}" stroke="#9aa0ab"/>`;
-  out+=`<line x1="${sx(xmin)}" y1="${sy(0)}" x2="${sx(xmax)}" y2="${sy(0)}" stroke="#9aa0ab"/>`;
+  out+=`<line x1="${sx(0)}" y1="${sy(ymin)}" x2="${sx(0)}" y2="${sy(ymax)}" stroke="#8f8778"/>`;
+  out+=`<line x1="${sx(xmin)}" y1="${sy(0)}" x2="${sx(xmax)}" y2="${sy(0)}" stroke="#8f8778"/>`;
   for(let x=Math.ceil(xmin);x<=xmax;x++) for(let y=Math.ceil(ymin);y<=ymax;y++){
     const ok=cons.every(k=>sat(k,x,y));
-    out+=`<circle cx="${sx(x)}" cy="${sy(y)}" r="${ok?3.8:2}" fill="${ok?'#15803d':'#c9c6bd'}"/>`;
+    out+=`<circle cx="${sx(x)}" cy="${sy(y)}" r="${ok?3.8:2}" fill="${ok?'#1d2640':'#c9c6bd'}"/>`;
   }
   cons.forEach(k=>{
     if(k.a===0&&k.b===0) return;
     let x1,y1,x2,y2;
     if(k.b!==0){ x1=xmin; y1=(k.c-k.a*xmin)/k.b; x2=xmax; y2=(k.c-k.a*xmax)/k.b; }
     else { x1=x2=k.c/k.a; y1=ymin; y2=ymax; }
-    out+=`<line x1="${sx(x1)}" y1="${sy(y1)}" x2="${sx(x2)}" y2="${sy(y2)}" stroke="#b42318" stroke-width="2"/>`;
+    out+=`<line x1="${sx(x1)}" y1="${sy(y1)}" x2="${sx(x2)}" y2="${sy(y2)}" stroke="#b4432a" stroke-width="2"/>`;
   });
   out+=`</svg>`;
   return out;

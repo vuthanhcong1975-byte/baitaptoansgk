@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f8f6fd;--card:#fff;--ink:#1d2330;--mute:#6b7280;--line:#e4e1d8;--accent:#1a4be0;--accent2:#eef3ff;--T:#15803d;--F:#b91c1c;--A:#2563eb;--B:#ea580c;--warn:#fff7e0;--warnb:#f0b429;--hook:#f4effd;--hookb:#1a4be0}
+:root{--bg:#fbf7ee;--card:#fff;--ink:#1d2640;--mute:#6b6456;--line:#e4e1d8;--accent:#1d2640;--accent2:#f3ecdc;--T:#1d2640;--F:#b4432a;--A:#1d2640;--B:#b4432a;--warn:#f3ecdc;--warnb:#c9a46a;--hook:#f3ecdc;--hookb:#1d2640}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:"Be Vietnam Pro",system-ui,sans-serif;line-height:1.6;font-size:16px}
 .wrap{max-width:780px;margin:0 auto;padding:28px 18px 60px}
@@ -36,7 +36,7 @@ svg text{font-family:"Be Vietnam Pro",sans-serif}
 .ro{border-radius:12px;padding:10px;text-align:center;background:#fafaf7;border:1px solid var(--line)}
 .ro .k{font-size:13px;color:var(--mute)}
 .ro .v{font-size:18px;font-weight:700;margin-top:2px}
-.ro.s{border-color:#93c5fd}.ro.c{border-color:#fdba74}
+.ro.s{border-color:#b8c3d9}.ro.c{border-color:#d8ccb3}
 .reveal{margin-top:10px}
 .ans{display:none;background:#fafaf7;border:1px dashed #cfcab9;border-radius:10px;padding:12px;margin-top:8px}
 .ans.show{display:block}
@@ -194,13 +194,13 @@ function drawTri(el,P,labels){
   const nudge=m=>{const dx=m[0]-cx, dy=m[1]-cy; const L=Math.hypot(dx,dy)||1; return [m[0]+dx/L*12, m[1]+dy/L*12];};
   const lAB=nudge(mAB), lBC=nudge(mBC), lCA=nudge(mCA);
   el.innerHTML=`
-   <polygon points="${Q.A[0]},${Q.A[1]} ${Q.B[0]},${Q.B[1]} ${Q.C[0]},${Q.C[1]}" fill="#eef3ff" stroke="#1a4be0" stroke-width="2.5" stroke-linejoin="round"/>
-   <text x="${vA[0]}" y="${vA[1]+4}" text-anchor="middle" font-size="15" font-weight="700" fill="#1d2330">A</text>
-   <text x="${vB[0]}" y="${vB[1]+4}" text-anchor="middle" font-size="15" font-weight="700" fill="#1d2330">B</text>
-   <text x="${vC[0]}" y="${vC[1]+4}" text-anchor="middle" font-size="15" font-weight="700" fill="#1d2330">C</text>
-   <text x="${lAB[0]}" y="${lAB[1]+4}" text-anchor="middle" font-size="13" fill="#2563eb">${labels.c}</text>
-   <text x="${lBC[0]}" y="${lBC[1]+4}" text-anchor="middle" font-size="13" fill="#ea580c">${labels.a}</text>
-   <text x="${lCA[0]}" y="${lCA[1]+4}" text-anchor="middle" font-size="13" fill="#1a4be0">${labels.b}</text>`;
+   <polygon points="${Q.A[0]},${Q.A[1]} ${Q.B[0]},${Q.B[1]} ${Q.C[0]},${Q.C[1]}" fill="#f3ecdc" stroke="#1d2640" stroke-width="2.5" stroke-linejoin="round"/>
+   <text x="${vA[0]}" y="${vA[1]+4}" text-anchor="middle" font-size="15" font-weight="700" fill="#1d2640">A</text>
+   <text x="${vB[0]}" y="${vB[1]+4}" text-anchor="middle" font-size="15" font-weight="700" fill="#1d2640">B</text>
+   <text x="${vC[0]}" y="${vC[1]+4}" text-anchor="middle" font-size="15" font-weight="700" fill="#1d2640">C</text>
+   <text x="${lAB[0]}" y="${lAB[1]+4}" text-anchor="middle" font-size="13" fill="#1d2640">${labels.c}</text>
+   <text x="${lBC[0]}" y="${lBC[1]+4}" text-anchor="middle" font-size="13" fill="#b4432a">${labels.a}</text>
+   <text x="${lCA[0]}" y="${lCA[1]+4}" text-anchor="middle" font-size="13" fill="#1d2640">${labels.b}</text>`;
 }
 
 // ---- widget 1: côsin

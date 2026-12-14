@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f8f6fd;--card:#fff;--ink:#1d2330;--mute:#6b7280;--line:#e4e1d8;--accent:#1a4be0;--accent2:#eef3ff;--T:#15803d;--F:#b91c1c;--A:#2563eb;--B:#ea580c;--warn:#fff7e0;--warnb:#f0b429;--hook:#f4effd;--hookb:#1a4be0}
+:root{--bg:#fbf7ee;--card:#fff;--ink:#1d2640;--mute:#6b6456;--line:#e4e1d8;--accent:#1d2640;--accent2:#f3ecdc;--T:#1d2640;--F:#b4432a;--A:#1d2640;--B:#b4432a;--warn:#f3ecdc;--warnb:#c9a46a;--hook:#f3ecdc;--hookb:#1d2640}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:"Be Vietnam Pro",system-ui,sans-serif;line-height:1.6;font-size:16px}
 .wrap{max-width:780px;margin:0 auto;padding:28px 18px 60px}
@@ -36,7 +36,7 @@ svg text{font-family:"Be Vietnam Pro",sans-serif}
 .ro{border-radius:12px;padding:10px;text-align:center;background:#fafaf7;border:1px solid var(--line)}
 .ro .k{font-size:13px;color:var(--mute)}
 .ro .v{font-size:17px;font-weight:700;margin-top:2px}
-.ro.s{border-color:#93c5fd}.ro.c{border-color:#fdba74}
+.ro.s{border-color:#b8c3d9}.ro.c{border-color:#d8ccb3}
 .verdict{margin-top:10px;padding:12px 14px;border-radius:12px;background:#fafaf7;border:1px solid var(--line);font-weight:600}
 .reveal{margin-top:10px}
 .ans{display:none;background:#fafaf7;border:1px dashed #cfcab9;border-radius:10px;padding:12px;margin-top:8px}
@@ -169,15 +169,15 @@ function grid(){
   let s='';
   for(let i=-6;i<=6;i++){ s+=`<line x1="${X(i)}" y1="${Y(-5)}" x2="${X(i)}" y2="${Y(5)}" stroke="#eeece4" stroke-width="1"/>`; }
   for(let j=-5;j<=5;j++){ s+=`<line x1="${X(-6)}" y1="${Y(j)}" x2="${X(6)}" y2="${Y(j)}" stroke="#eeece4" stroke-width="1"/>`; }
-  s+=`<line x1="${X(-6)}" y1="${Y(0)}" x2="${X(6)}" y2="${Y(0)}" stroke="#9ca3af" stroke-width="1.5"/>`;
-  s+=`<line x1="${X(0)}" y1="${Y(-5)}" x2="${X(0)}" y2="${Y(5)}" stroke="#9ca3af" stroke-width="1.5"/>`;
-  s+=`<text x="${X(6)-4}" y="${Y(0)-6}" font-size="12" fill="#6b7280">x</text><text x="${X(0)+6}" y="${Y(5)+10}" font-size="12" fill="#6b7280">y</text><text x="${X(0)+5}" y="${Y(0)+14}" font-size="12" fill="#6b7280">O</text>`;
+  s+=`<line x1="${X(-6)}" y1="${Y(0)}" x2="${X(6)}" y2="${Y(0)}" stroke="#8f8778" stroke-width="1.5"/>`;
+  s+=`<line x1="${X(0)}" y1="${Y(-5)}" x2="${X(0)}" y2="${Y(5)}" stroke="#8f8778" stroke-width="1.5"/>`;
+  s+=`<text x="${X(6)-4}" y="${Y(0)-6}" font-size="12" fill="#6b6456">x</text><text x="${X(0)+6}" y="${Y(5)+10}" font-size="12" fill="#6b6456">y</text><text x="${X(0)+5}" y="${Y(0)+14}" font-size="12" fill="#6b6456">O</text>`;
   return s;
 }
 const defs=`<defs>
-  <marker id="mt" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#1a4be0"/></marker>
-  <marker id="mb" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#2563eb"/></marker>
-  <marker id="mo" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#ea580c"/></marker>
+  <marker id="mt" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#1d2640"/></marker>
+  <marker id="mb" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#1d2640"/></marker>
+  <marker id="mo" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#b4432a"/></marker>
 </defs>`;
 function arrow(p,q,color,id,w=3){
   return `<line x1="${X(p[0])}" y1="${Y(p[1])}" x2="${X(q[0])}" y2="${Y(q[1])}" stroke="${color}" stroke-width="${w}" marker-end="url(#${id})"/>`;
@@ -188,9 +188,9 @@ function s1(){
   const ax=+$('#ax1').value, ay=+$('#ay1').value, bx=+$('#bx1').value, by=+$('#by1').value;
   $('#ax1v').textContent=ax; $('#ay1v').textContent=ay; $('#bx1v').textContent=bx; $('#by1v').textContent=by;
   const dx=bx-ax, dy=by-ay, len=Math.hypot(dx,dy);
-  let s=defs+grid()+arrow([ax,ay],[bx,by],'#1a4be0','mt',3.5);
-  s+=`<circle cx="${X(ax)}" cy="${Y(ay)}" r="6" fill="#1d2330"/><text x="${X(ax)-14}" y="${Y(ay)+18}" font-size="14" font-weight="700" fill="#1d2330">A</text>`;
-  s+=`<circle cx="${X(bx)}" cy="${Y(by)}" r="6" fill="#1d2330"/><text x="${X(bx)+8}" y="${Y(by)-8}" font-size="14" font-weight="700" fill="#1d2330">B</text>`;
+  let s=defs+grid()+arrow([ax,ay],[bx,by],'#1d2640','mt',3.5);
+  s+=`<circle cx="${X(ax)}" cy="${Y(ay)}" r="6" fill="#1d2640"/><text x="${X(ax)-14}" y="${Y(ay)+18}" font-size="14" font-weight="700" fill="#1d2640">A</text>`;
+  s+=`<circle cx="${X(bx)}" cy="${Y(by)}" r="6" fill="#1d2640"/><text x="${X(bx)+8}" y="${Y(by)-8}" font-size="14" font-weight="700" fill="#1d2640">B</text>`;
   $('#s1').innerHTML=s;
   $('#r1').innerHTML=`
     <div class="ro"><div class="k">vectơ AB</div><div class="v">(${dx}; ${dy})</div></div>
@@ -205,9 +205,9 @@ function s2(){
   const ux=3, uy=2;
   const vx=+$('#vx2').value, vy=+$('#vy2').value;
   $('#vx2v').textContent=vx; $('#vy2v').textContent=vy;
-  let s=defs+grid()+arrow([0,0],[ux,uy],'#2563eb','mb',3.5)+arrow([0,0],[vx,vy],'#ea580c','mo',3.5);
-  s+=`<text x="${X(ux)+6}" y="${Y(uy)-6}" font-size="14" font-weight="700" fill="#2563eb">u = (${ux}; ${uy})</text>`;
-  s+=`<text x="${X(vx)+6}" y="${Y(vy)+16}" font-size="14" font-weight="700" fill="#ea580c">v = (${vx}; ${vy})</text>`;
+  let s=defs+grid()+arrow([0,0],[ux,uy],'#1d2640','mb',3.5)+arrow([0,0],[vx,vy],'#b4432a','mo',3.5);
+  s+=`<text x="${X(ux)+6}" y="${Y(uy)-6}" font-size="14" font-weight="700" fill="#1d2640">u = (${ux}; ${uy})</text>`;
+  s+=`<text x="${X(vx)+6}" y="${Y(vy)+16}" font-size="14" font-weight="700" fill="#b4432a">v = (${vx}; ${vy})</text>`;
   $('#s2').innerHTML=s;
   const cross=ux*vy-uy*vx, dot=ux*vx+uy*vy;
   let msg;
