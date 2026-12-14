@@ -193,3 +193,13 @@ a.lesson.lcard:hover .lt{color:var(--accent)}
 section.step,.card{background:var(--card);box-shadow:none;border:1px solid var(--line);border-radius:var(--radius)}
 .num{background:var(--ink);border-radius:2px}
 .hook{background:var(--brand-soft);border-left-color:var(--accent)}
+
+/* Ảnh minh họa trong banner */
+.hero-in{display:grid;grid-template-columns:1fr;gap:24px;align-items:start}
+.hero-art{display:none}
+@media (min-width:860px){
+  .hero-in{grid-template-columns:1.25fr 1fr;column-gap:48px}
+  .hero-art{display:block;grid-column:2;grid-row:1 / span 3;align-self:center;border:1px solid var(--line);background:var(--card);padding:10px;box-shadow:6px 6px 0 var(--brand-soft)}
+  .hero-art svg{display:block;width:100%;height:auto}
+  .chap-nav{grid-column:1 / -1}
+}
