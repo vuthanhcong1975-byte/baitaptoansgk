@@ -85,7 +85,7 @@ footer.site b{color:var(--ink-2)}
 .chain{border:2px solid #d9ccf5;border-radius:14px;padding:14px;margin:14px 0;background:#fcfbff}
 .chain-h{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:-14px -14px 10px;padding:12px 14px;border-radius:12px 12px 0 0;background:var(--brand);color:#fff}
 .chain-h b{color:#fff;font-size:16px}
-.prog{font-size:13px;color:#4a2e8c;font-weight:700;background:#fff;border-radius:999px;padding:3px 10px}
+.prog{font-size:13px;color:#1a4be0;font-weight:700;background:#fff;border-radius:999px;padding:3px 10px}
 .step-row{border-top:1px dashed #ddd6f3;padding:10px 0}
 .step-row:first-of-type{border-top:0}
 .sq{font-weight:600;display:flex;gap:10px;align-items:flex-start}
