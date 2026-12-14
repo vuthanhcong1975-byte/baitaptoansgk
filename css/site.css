@@ -113,3 +113,4 @@ a.tile{display:flex;flex-direction:column;gap:2px;background:var(--card);border:
 a.tile:hover{transform:translateY(-1px);border-color:#c4b0f5}
 a.tile .tn{font-size:.75rem;font-weight:800;color:var(--brand-2);text-transform:uppercase;letter-spacing:.3px}
 a.tile .tt{font-size:.92rem;font-weight:600;color:var(--ink);line-height:1.35}
+a.tile .tch{font-size:.72rem;font-weight:700;color:var(--muted);border-bottom:1px dashed var(--line);padding-bottom:4px;margin-bottom:4px;line-height:1.3}
