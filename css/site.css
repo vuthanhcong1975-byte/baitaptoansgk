@@ -106,7 +106,9 @@ footer.site b{color:var(--ink-2)}
 .problem{background:#fff7e0;border:1.5px solid #f0c75e;border-left:6px solid #e0a800;border-radius:10px;padding:12px 14px;margin:0 0 12px;line-height:1.6;color:#4a3800}
 .problem b{color:#8a5a00}
 
-.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px;margin-bottom:6px}
+.tiles{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-bottom:6px}
+@media (max-width:900px){.tiles{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:560px){.tiles{grid-template-columns:repeat(2,1fr)}}
 a.tile{display:flex;flex-direction:column;gap:2px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;text-decoration:none;color:inherit;box-shadow:var(--shadow);transition:border-color .15s,transform .15s}
 a.tile:hover{transform:translateY(-1px);border-color:#c4b0f5}
 a.tile .tn{font-size:.75rem;font-weight:800;color:var(--brand-2);text-transform:uppercase;letter-spacing:.3px}
