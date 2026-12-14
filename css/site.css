@@ -117,4 +117,8 @@ a.tile .tch{font-size:.72rem;font-weight:700;color:var(--muted);border-bottom:1p
 
 .chapter-block{display:block;margin-top:34px}
 .chapter-block>.chapter{margin:0 0 6px}
-.lessons{display:grid;grid-template-columns:1fr;gap:12px;margin-top:10px}
+.lessons{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:10px}
+@media (max-width:760px){.lessons{grid-template-columns:1fr}}
+a.lesson.lcard{flex-direction:column;gap:6px;align-items:flex-start}
+.lcard .lbl{font-size:.75rem;font-weight:800;color:var(--brand-2);text-transform:uppercase;letter-spacing:.3px}
+.lcard .lt{font-size:1rem;font-weight:700;color:var(--ink);line-height:1.4}
