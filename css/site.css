@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&display=swap');
 /* Giao diện dùng chung cho toàn bộ website Toán 10 */
 :root{
   --brand:#1a4be0;
@@ -149,3 +150,46 @@ details.grade>summary:hover{color:var(--brand)}
 details.grade[open]>summary .chev{transform:rotate(-135deg)}
 .grade-body{padding:0 22px 22px}
 .grade-body .chapter-block{margin-top:12px}
+
+/* ===== Diện mạo sách giáo khoa in trên giấy: giấy kem, chữ serif, mực xanh đen, dấu đỏ nhấn ===== */
+:root{
+  --paper:#f5efe2; --card:#fbf7ee; --line:#d8ccb3; --ink:#1d2640; --ink-2:#434b61; --muted:#7a7463;
+  --brand:#1d2640; --brand-2:#1d2640; --brand-soft:#ece4d2; --accent:#b4432a;
+  --radius:4px; --shadow:none;
+  --serif:"Playfair Display",Georgia,"Times New Roman",serif;
+}
+body{background-color:var(--paper);background-image:radial-gradient(rgba(29,38,64,.09) 1px,transparent 1px);background-size:22px 22px}
+h1,h2,h3,.brand,.hero h1,.chapter h2,details.grade>summary{font-family:var(--serif)}
+h1{font-weight:800;letter-spacing:-.01em}
+.topbar{background:rgba(245,239,226,.94);border-bottom:1px solid var(--line)}
+.brand-mark{background:var(--ink);border-radius:2px;font-family:var(--serif);letter-spacing:.5px}
+.brand{font-family:var(--serif);font-size:1.05rem;letter-spacing:.2px}
+.hero{background:transparent;border-bottom:0;padding:72px 24px 48px}
+.hero .eyebrow{background:none;color:var(--accent);padding:0;border-radius:0;letter-spacing:2px;font-size:.72rem;font-weight:700;border-top:1px solid var(--accent);padding-top:10px;display:inline-block;min-width:260px}
+.hero h1{color:var(--ink);font-size:clamp(2.1rem,5.2vw,3.6rem);font-weight:800;line-height:1.08;max-width:14ch;margin:18px 0 18px}
+.hero p{font-size:1.05rem;color:var(--ink-2);max-width:58ch;font-style:italic}
+.chap-nav{gap:0;margin-top:34px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.chap-nav a{background:none;border:0;border-radius:0;color:var(--ink-2);font-weight:600;padding:12px 14px;font-size:.9rem}
+.chap-nav a:hover,.chap-nav a:focus-visible{background:none;color:var(--accent);border-color:transparent;text-decoration:underline}
+.toolbar button{background:none;border:1px solid var(--ink);border-radius:0;color:var(--ink);font-weight:600}
+.toolbar button:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+details.grade{background:transparent;border:0;border-top:2px solid var(--ink);border-radius:0;box-shadow:none;margin:28px 0 0}
+details.grade>summary{padding:20px 4px;font-size:1.6rem;font-weight:700;letter-spacing:-.01em}
+details.grade>summary:hover{color:var(--accent)}
+.chev{border-color:var(--ink)}
+.grade-body{padding:4px 4px 28px}
+.chapter-block{margin-top:14px}
+.chapter h2{font-size:1.25rem;font-weight:700;color:var(--ink);border-bottom:0}
+.chapter .muted,.muted{color:var(--muted);font-style:italic}
+a.lesson.lcard{background:transparent;border:0;border-top:1px solid var(--line);border-radius:0;padding:18px 6px;box-shadow:none;gap:22px;align-items:baseline}
+a.lesson.lcard:hover{background:transparent;transform:none;padding-left:14px;box-shadow:none}
+a.lesson.lcard:hover .lt{color:var(--accent)}
+.lbox{width:auto;height:auto;background:none;color:var(--accent);font-family:var(--serif);font-size:1.7rem;font-weight:800;letter-spacing:0;text-transform:none;display:block;min-width:4.6rem;text-align:left;line-height:1}
+.lbl,.lchap{color:var(--muted);font-style:italic}
+.lt{font-family:var(--serif);font-size:1.3rem;font-weight:700;color:var(--ink);line-height:1.3}
+.lessons{gap:0}
+.tile{box-shadow:none}
+.footer-note{font-style:italic}
+section.step,.card{background:var(--card);box-shadow:none;border:1px solid var(--line);border-radius:var(--radius)}
+.num{background:var(--ink);border-radius:2px}
+.hook{background:var(--brand-soft);border-left-color:var(--accent)}
