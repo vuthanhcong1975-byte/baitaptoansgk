@@ -203,3 +203,5 @@ section.step,.card{background:var(--card);box-shadow:none;border:1px solid var(-
   .hero-art svg{display:block;width:100%;height:auto}
   .chap-nav{grid-column:1 / -1}
 }
+
+.ph-box{border:2px dashed var(--line);border-radius:10px;min-height:140px;display:flex;align-items:center;justify-content:center;color:var(--muted);font-style:italic;margin-top:10px;background:var(--card)}
