@@ -3,21 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bài 5 · Giá trị lượng giác của góc từ 0° đến 180°</title>
+<title>Bài 5 — Giá trị lượng giác của góc từ 0° đến 180°</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#fbf7ee;--card:#fff;--ink:#1d2640;--mute:#6b6456;--line:#e4e1d8;--accent:#1d2640;--accent2:#f3ecdc;--T:#1d2640;--F:#b4432a;--A:#1d2640;--B:#b4432a;--warn:#f3ecdc;--warnb:#c9a46a;--hook:#f3ecdc;--hookb:#1d2640}
+:root{--bg:#fbf7ee;--card:var(--color-sheet);--ink:#1d2640;--mute:#6b6456;--line:#e4e1d8;--accent:#1d2640;--accent2:#f3ecdc;--T:#1d2640;--F:#b4432a;--A:#1d2640;--B:#b4432a;--warn:#f3ecdc;--warnb:#c9a46a;--hook:#f3ecdc;--hookb:#1d2640}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:"Be Vietnam Pro",system-ui,sans-serif;line-height:1.6;font-size:16px}
 .wrap{max-width:780px;margin:0 auto;padding:28px 18px 60px}
 header{margin-bottom:22px}
-.tag{display:inline-block;background:var(--accent);color:#fff;font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px;letter-spacing:.3px}
+.tag{display:inline-block;background:var(--accent);color:var(--color-sheet);font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px;letter-spacing:.3px}
 h1{font-size:26px;margin:10px 0 6px;line-height:1.25}
 .sub{color:var(--mute);margin:0}
-.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;margin:18px 0;box-shadow:0 1px 2px rgba(0,0,0,.03)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;margin:18px 0;box-shadow:0 1px 2px var(--k-rgba-0-0-0-03)}
 .sec{display:flex;gap:12px;align-items:center;margin:0 0 12px}
-.num{flex:0 0 auto;width:34px;height:34px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700}
+.num{flex:0 0 auto;width:34px;height:34px;border-radius:50%;background:var(--accent);color:var(--color-sheet);display:flex;align-items:center;justify-content:center;font-weight:700}
 .sec h2{font-size:19px;margin:0;line-height:1.3}
 p{margin:8px 0}
 .hook{background:var(--hook);border-left:4px solid var(--hookb);border-radius:10px;padding:12px 14px;margin:12px 0}
@@ -25,42 +25,42 @@ p{margin:8px 0}
 .def{background:var(--accent2);border-radius:10px;padding:12px 14px;margin:12px 0}
 .def b{color:var(--accent)}
 .row{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
-.chip{border:1.5px solid var(--line);background:#fff;border-radius:12px;padding:8px 12px;font:inherit;cursor:pointer;min-width:64px;text-align:center}
+.chip{border:1.5px solid var(--line);background:var(--color-sheet);border-radius:12px;padding:8px 12px;font:inherit;cursor:pointer;min-width:64px;text-align:center}
 .chip.on{border-color:var(--accent);background:var(--accent2)}
-.btn{border:0;background:var(--accent);color:#fff;font:inherit;font-weight:600;border-radius:10px;padding:9px 14px;cursor:pointer}
-.btn.ghost{background:#fff;color:var(--accent);border:1.5px solid var(--accent)}
+.btn{border:0;background:var(--accent);color:var(--color-sheet);font:inherit;font-weight:600;border-radius:10px;padding:9px 14px;cursor:pointer}
+.btn.ghost{background:var(--color-sheet);color:var(--accent);border:1.5px solid var(--accent)}
 .slider{width:100%;accent-color:var(--accent)}
 .readout{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:10px}
-.ro{border-radius:12px;padding:10px;text-align:center;background:#fafaf7;border:1px solid var(--line)}
+.ro{border-radius:12px;padding:10px;text-align:center;background:var(--k-fafaf7);border:1px solid var(--line)}
 .ro .k{font-size:13px;color:var(--mute)}
 .ro .v{font-size:18px;font-weight:700;margin-top:2px}
-.ro.s{border-color:#b8c3d9}.ro.c{border-color:#d8ccb3}
+.ro.s{border-color:var(--k-b8c3d9)}.ro.c{border-color:var(--k-d8ccb3)}
 .ro .v.und{font-size:14px;color:var(--F);font-weight:600}
 .big{font-size:20px;font-weight:700;text-align:center;margin:6px 0 0}
 table{width:100%;border-collapse:collapse;margin:10px 0;font-size:15px}
 th,td{border:1px solid var(--line);padding:8px 6px;text-align:center}
-th{background:#faf9f5}
+th{background:var(--k-faf9f5)}
 table.vt{max-width:460px;margin:10px auto;font-size:15px}
 table.vt td:first-child,table.vt th:first-child{font-weight:700;width:22%}
 .ok-t{color:var(--T);font-weight:700}
 .reveal{margin-top:10px}
-.ans{display:none;background:#fafaf7;border:1px dashed #cfcab9;border-radius:10px;padding:12px;margin-top:8px}
+.ans{display:none;background:var(--k-fafaf7);border:1px dashed var(--k-cfcab9);border-radius:10px;padding:12px;margin-top:8px}
 .ans.show{display:block}
 .q{margin:6px 0}
-.svgbox{background:#fff;border-radius:12px;border:1px solid var(--line);padding:8px}
+.svgbox{background:var(--color-sheet);border-radius:12px;border:1px solid var(--line);padding:8px}
 svg text{font-family:"Be Vietnam Pro",sans-serif}
 .mini{font-size:14px;color:var(--mute)}
-.ex{border:1px solid var(--line);border-radius:12px;padding:14px;margin:12px 0;background:#fcfcfa}
+.ex{border:1px solid var(--line);border-radius:12px;padding:14px;margin:12px 0;background:var(--k-fcfcfa)}
 .ex h3{margin:0 0 6px;font-size:16px;color:var(--accent)}
 @media (max-width:560px){.readout{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}}
 </style>
 <link rel="stylesheet" href="css/site.css">
 </head>
 <body>
-<header class="topbar"><div class="topbar-in"><a class="brand" href="index.html"><span class="brand-mark">10</span><span>Toán 10 · KNTT</span></a><a class="home-link" href="index.html">← Danh mục bài</a></div></header>
+<header class="topbar"><div class="topbar-in"><a class="brand" href="index.html"><span class="brand-mark">10</span><span>Toán 10 — KNTT</span></a><a class="home-link" href="index.html">← Danh mục bài</a></div></header>
 <div class="wrap">
 <header>
-  <span class="tag">Chương III · Hệ thức lượng trong tam giác</span>
+  <span class="tag">Chương III — Hệ thức lượng trong tam giác</span>
   <h1>Bài 5. Giá trị lượng giác của góc từ 0° đến 180°</h1>
   <p class="sub">Lớp 9 chỉ dùng sin, cos, tan, cot cho góc nhọn. Bài này mở rộng cho mọi góc từ 0° đến 180°.</p>
 </header>
@@ -182,7 +182,7 @@ svg text{font-family:"Be Vietnam Pro",sans-serif}
     <div class="ans"><p>sin 135° = √2/2 và cos 135° = −√2/2, nên tổng bằng 0.</p></div></div>
 </div>
 
-<p class="mini" style="text-align:center">Bài 5 · Chương III · Nội dung lý thuyết được diễn đạt lại từ SGK Toán 10 Kết nối tri thức; ví dụ và minh họa tự biên soạn.</p>
+<p class="mini" style="text-align:center">Bài 5 — Chương III — Nội dung lý thuyết được diễn đạt lại từ SGK Toán 10 Kết nối tri thức; ví dụ và minh họa tự biên soạn.</p>
 </div>
 
 <script>
@@ -320,7 +320,7 @@ function renderSin(){
   const a=180-Math.asin(k)*180/Math.PI;
   scene($('#sinSvg'),[{a:a,c:'#1d2640',l:'M'}]);
   const c=-Math.sqrt(1-k*k), t=k/c;
-  $('#sinTxt').innerHTML=`sin α = ${k.toFixed(2).replace('.',',')} → α ≈ ${dgm(a)} · cos α ≈ ${dec(c)} · tan α ≈ ${dec(t)}`;
+  $('#sinTxt').innerHTML=`sin α = ${k.toFixed(2).replace('.',',')} → α ≈ ${dgm(a)} — cos α ≈ ${dec(c)} — tan α ≈ ${dec(t)}`;
 }
 $('#trapK').addEventListener('input',renderTrap);
 $('#sinK').addEventListener('input',renderSin);
