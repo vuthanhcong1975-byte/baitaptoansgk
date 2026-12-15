@@ -205,3 +205,10 @@ section.step,.card{background:var(--card);box-shadow:none;border:1px solid var(-
 }
 
 .ph-box{border:2px dashed var(--line);border-radius:10px;min-height:140px;display:flex;align-items:center;justify-content:center;color:var(--muted);font-style:italic;margin-top:10px;background:var(--card)}
+
+/* Điều hướng nhanh trong bài giảng */
+.topnav{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 8px}
+.topnav a{text-decoration:none;font-weight:600;font-size:14px;color:var(--ink);background:#fff;border:1px solid var(--line);padding:6px 12px;border-radius:999px}
+.topnav a:hover{border-color:var(--brand)}
+.totop{display:block;text-align:right;font-size:13px;color:var(--muted);opacity:.5;text-decoration:none;margin:2px 6px 16px}
+.totop:hover{opacity:1}
