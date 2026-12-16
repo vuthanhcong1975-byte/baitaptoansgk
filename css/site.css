@@ -257,3 +257,7 @@ details.grade{border-top:6px solid var(--gc,var(--ink))}
 #lop10{--gc:#3f7fd1}
 #lop11{--gc:#d9534f}
 #lop12{--gc:#2e4057}
+
+/* Dải bảng xanh giữa thanh lớp trên trang chủ (dùng chung cho mọi lớp) */
+details.grade>summary::before{content:"";flex:1;height:40px;margin:0 22px;border-radius:12px;background:url('../img/lop-banner.png') center/cover no-repeat}
+@media (max-width:560px){details.grade>summary::before{display:none}}
