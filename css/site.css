@@ -259,3 +259,11 @@ details.grade{border-top:6px solid var(--gc,var(--ink))}
 #lop12{--gc:#2e4057}
 
 #lop1t2{--gc:#e8956f}
+
+/* Mục lớp: thẻ bo tròn, dải màu bên trái, chữ nhỏ gọn hơn */
+details.grade{position:relative;overflow:hidden;border:0;border-radius:18px;background:linear-gradient(180deg,#fff 0%,#fffaf2 100%);box-shadow:0 8px 22px rgba(29,38,64,.10);margin:18px 0}
+details.grade::before{content:"";position:absolute;left:0;top:0;bottom:0;width:8px;background:var(--gc,var(--ink))}
+details.grade>summary{padding:18px 26px 18px 28px;font-size:1.2rem;font-weight:700}
+details.grade>summary:hover{color:var(--ink);background:rgba(29,38,64,.03)}
+details.grade[open]>summary{border-bottom:1px dashed var(--line)}
+.grade-body{padding:14px 26px 24px 28px}
