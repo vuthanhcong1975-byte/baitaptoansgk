@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Toán 1 — Bài 24. Luyện tập chung · Bài giảng Toán SGK</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#fbf7ee; --card:#fff; --ink:#1d2640; --muted:#6b6456; --line:#e3e0d7;
+  --accent:#1d2640; --accent-bg:#f3ecdc;
+  --T:#1d2640; --Tbg:#ece4d2; --F:#b4432a; --Fbg:#f6e3dc; --warn:#8a5a2b; --warnbg:#f3ecdc;
+  --font:"Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);line-height:1.55}
+.wrap{max-width:900px;margin:0 auto;padding:18px 14px 56px}
+h1{font-size:clamp(1.5rem,4vw,2.1rem);margin:4px 0 2px;font-weight:800}
+.sub{color:var(--muted);margin:0 0 14px}
+section.step{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;margin:16px 0}
+.step-h{display:flex;align-items:center;gap:12px;margin-bottom:8px}
+.num{flex:0 0 auto;width:38px;height:38px;border-radius:50%;background:var(--accent);color:#fff;font-weight:800;display:grid;place-items:center}
+.step-h h2{margin:0;font-size:1.15rem}
+.def{background:#faf9f5;border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:8px 0}
+.def b{color:var(--accent)}
+.hook{background:var(--accent-bg);border-left:4px solid var(--accent);padding:8px 12px;border-radius:0 10px 10px 0;margin:10px 0;font-size:.96rem}
+.trap{background:var(--warnbg);border-left:4px solid var(--warn);padding:8px 12px;border-radius:0 10px 10px 0;margin:10px 0;font-size:.96rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:10px 0}
+.btn{font:inherit;font-weight:700;padding:9px 14px;border-radius:12px;border:2px solid var(--line);background:#fff;cursor:pointer}
+.btn.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn:focus-visible,input[type=range]:focus-visible{outline:3px solid #b8c3d9;outline-offset:2px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media (max-width:560px){.grid2{grid-template-columns:1fr}}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px}
+.sym{font-family:"Cambria Math","STIX Two Math",serif;font-size:1.06em}
+.muted{color:var(--muted);font-size:.92rem}
+.lamp{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;font-weight:800}
+.lamp.T{background:var(--Tbg);color:var(--T)}
+.lamp.F{background:var(--Fbg);color:var(--F)}
+.lamp i{width:12px;height:12px;border-radius:50%;background:currentColor;display:inline-block}
+.verdict{min-height:2.4em;padding:10px 12px;border-radius:10px;background:#f3f1ea;font-size:.96rem;margin-top:8px}
+input[type=range]{width:100%;accent-color:var(--accent)}
+.big{font-size:1.6rem;font-weight:800;font-variant-numeric:tabular-nums}
+.ref{margin-top:10px;border:1px dashed var(--line);border-radius:12px;padding:8px 12px;background:#fcfcfa}
+.ref summary{cursor:pointer;color:var(--muted);font-size:.92rem;font-weight:600}
+.ref p{margin:6px 0;font-size:.92rem;color:var(--muted)}
+.plane{width:100%;max-width:460px;display:block;margin:8px auto;background:#fff;border:1px solid var(--line);border-radius:12px}
+.pill{display:inline-block;padding:7px 12px;border-radius:999px;border:2px solid var(--line);background:#fff;font-weight:700;cursor:pointer;font:inherit;margin:3px}
+.pill.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.reveal{font:inherit;font-weight:700;font-size:.92rem;padding:7px 12px;border-radius:10px;border:1px solid var(--accent);background:#fff;color:var(--accent);cursor:pointer;margin-top:6px}
+.ans{margin-top:8px;padding:10px 12px;border-radius:10px;background:#f3f1ea;font-size:.95rem}
+.ans[hidden]{display:none}
+.item{padding:10px 0;border-bottom:1px solid var(--line)}
+.item:last-child{border-bottom:0}
+footer{margin-top:20px}
+.pane{background:#fbf7ee;border:1px solid #e4dccb;border-radius:18px;padding:16px;margin:16px 0;box-shadow:0 2px 10px rgba(60,40,110,.06)}
+.pane-bt{border-color:#d8ccb3;background:#fbf7ee}
+.pane-h{font-size:13px;font-weight:800;letter-spacing:.6px;text-transform:uppercase;color:#1d2640;margin:0 0 10px}
+.jump{display:flex;gap:10px;margin:6px 0 14px;flex-wrap:wrap}
+.jump a{text-decoration:none;font-weight:700;color:#1d2640;background:#fff;border:1.5px solid #c9d0df;padding:8px 14px;border-radius:999px}
+</style>
+<link rel="stylesheet" href="../css/site.css">
+
+</head>
+<body>
+<div class="wrap" id="top">
+<nav class="topnav" aria-label="Điều hướng"><a href="../index.html">⌂ Trang chủ</a><a href="../index.html#lop1">← Lớp 1</a></nav>
+<h1>Toán 1 — Bài 24. Luyện tập chung</h1>
+<p class="muted">Theo SGK Toán 1, Kết nối tri thức, tập hai, từ trang 24. Chủ đề 6 · Các số đến 100.</p>
+<div class="pane pane-bt" id="bt"><div class="pane-h">Phần 2 — Giải Bài Tập</div>
+<section class="step"><div class="chain" id="cq24a"></div></section>
+<a class="totop" href="#top">↑ Về đầu trang</a>
+</div>
+<script src="../js/chain.js"></script>
+<script>
+mountChain('cq24a',{"title": "Luyện tập 1 (trang 24): Số gồm mấy chục và mấy đơn vị", "problem": "Số ?<br><img src=\"img/tap2-luyentap1-trang24.png\" alt=\"b) Bốn bó 10 quả và 4 quả lẻ; c) Năm bó 10 quả và 1 quả lẻ\" style=\"max-width:100%;height:auto;border-radius:10px;margin:8px 0\">", "steps": [{"type": "num", "q": "b) Số ở ô thứ nhất là số nào?", "ans": 44, "ph": "Nhập số", "hint": "4 bó 10 quả và 4 quả lẻ: 40 + 4 = 44.", "show": "Số cần điền là 44."}, {"type": "num", "q": "b) 44 gồm mấy chục?", "ans": 4, "ph": "Nhập số", "hint": "Số 40 là 4 chục.", "show": "44 gồm 4 chục."}, {"type": "num", "q": "b) 44 gồm mấy đơn vị?", "ans": 4, "ph": "Nhập số", "hint": "Có 4 quả lẻ.", "show": "44 gồm 4 đơn vị."}, {"type": "num", "q": "c) Số ở ô thứ nhất là số nào?", "ans": 51, "ph": "Nhập số", "hint": "5 bó 10 quả và 1 quả lẻ: 50 + 1 = 51.", "show": "Số cần điền là 51."}, {"type": "num", "q": "c) 51 gồm mấy chục?", "ans": 5, "ph": "Nhập số", "hint": "Số 50 là 5 chục.", "show": "51 gồm 5 chục."}, {"type": "num", "q": "c) 51 gồm mấy đơn vị?", "ans": 1, "ph": "Nhập số", "hint": "Có 1 quả lẻ.", "show": "51 gồm 1 đơn vị."}], "solution": "b) 44 gồm 4 chục và 4 đơn vị. c) 51 gồm 5 chục và 1 đơn vị."});
+</script>
+<footer class="muted">Bài giảng Toán SGK · Lớp 1 · Chủ đề 6</footer>
+</div>
+</body>
+</html>
