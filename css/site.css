@@ -227,10 +227,10 @@ a.lesson.lcard:hover .lbox::after{transform:translateX(4px)}
 .lchap{font-family:inherit;font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);font-style:normal}
 
 /* Lớp 1: thẻ có ảnh minh họa */
-#lop1 a.lesson.lcard .lbox{display:block;position:relative;height:56px;padding:0;background:none;box-shadow:none;border-radius:0;font-size:inherit;text-transform:none;letter-spacing:0;color:inherit}
-#lop1 a.lesson.lcard .lbox svg{display:block;width:100%;height:100%}
-#lop1 a.lesson.lcard .lbox::after{content:none}
-#lop1 .bnum{position:absolute;left:12px;top:10px;background:var(--brand);color:#f3ecdc;padding:4px 11px;border-radius:999px;font-family:var(--serif);font-size:.95rem;font-weight:700;line-height:1.3;box-shadow:0 2px 6px rgba(0,0,0,.15)}
+#lop1 , #lop1t2 a.lesson.lcard .lbox{display:block;position:relative;height:56px;padding:0;background:none;box-shadow:none;border-radius:0;font-size:inherit;text-transform:none;letter-spacing:0;color:inherit}
+#lop1 , #lop1t2 a.lesson.lcard .lbox svg{display:block;width:100%;height:100%}
+#lop1 , #lop1t2 a.lesson.lcard .lbox::after{content:none}
+#lop1 , #lop1t2 .bnum{position:absolute;left:12px;top:10px;background:var(--brand);color:#f3ecdc;padding:4px 11px;border-radius:999px;font-family:var(--serif);font-size:.95rem;font-weight:700;line-height:1.3;box-shadow:0 2px 6px rgba(0,0,0,.15)}
 
 /* Lớp 10: cùng kiểu thẻ với Lớp 1, không hiện nhãn chương */
 #lop10 .lchap{display:none}
