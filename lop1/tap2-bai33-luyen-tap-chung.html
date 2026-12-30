@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Toán 1 — Bài 33. Luyện tập chung · Bài giảng Toán SGK</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#fbf7ee; --card:#fff; --ink:#1d2640; --muted:#6b6456; --line:#e3e0d7;
+  --accent:#1d2640; --accent-bg:#f3ecdc;
+  --T:#1d2640; --Tbg:#ece4d2; --F:#b4432a; --Fbg:#f6e3dc; --warn:#8a5a2b; --warnbg:#f3ecdc;
+  --font:"Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);line-height:1.55}
+.wrap{max-width:900px;margin:0 auto;padding:18px 14px 56px}
+h1{font-size:clamp(1.5rem,4vw,2.1rem);margin:4px 0 2px;font-weight:800}
+.sub{color:var(--muted);margin:0 0 14px}
+section.step{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;margin:16px 0}
+.step-h{display:flex;align-items:center;gap:12px;margin-bottom:8px}
+.num{flex:0 0 auto;width:38px;height:38px;border-radius:50%;background:var(--accent);color:#fff;font-weight:800;display:grid;place-items:center}
+.step-h h2{margin:0;font-size:1.15rem}
+.def{background:#faf9f5;border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:8px 0}
+.def b{color:var(--accent)}
+.hook{background:var(--accent-bg);border-left:4px solid var(--accent);padding:8px 12px;border-radius:0 10px 10px 0;margin:10px 0;font-size:.96rem}
+.trap{background:var(--warnbg);border-left:4px solid var(--warn);padding:8px 12px;border-radius:0 10px 10px 0;margin:10px 0;font-size:.96rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:10px 0}
+.btn{font:inherit;font-weight:700;padding:9px 14px;border-radius:12px;border:2px solid var(--line);background:#fff;cursor:pointer}
+.btn.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn:focus-visible,input[type=range]:focus-visible{outline:3px solid #b8c3d9;outline-offset:2px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media (max-width:560px){.grid2{grid-template-columns:1fr}}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px}
+.sym{font-family:"Cambria Math","STIX Two Math",serif;font-size:1.06em}
+.muted{color:var(--muted);font-size:.92rem}
+.lamp{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;font-weight:800}
+.lamp.T{background:var(--Tbg);color:var(--T)}
+.lamp.F{background:var(--Fbg);color:var(--F)}
+.lamp i{width:12px;height:12px;border-radius:50%;background:currentColor;display:inline-block}
+.verdict{min-height:2.4em;padding:10px 12px;border-radius:10px;background:#f3f1ea;font-size:.96rem;margin-top:8px}
+input[type=range]{width:100%;accent-color:var(--accent)}
+.big{font-size:1.6rem;font-weight:800;font-variant-numeric:tabular-nums}
+.ref{margin-top:10px;border:1px dashed var(--line);border-radius:12px;padding:8px 12px;background:#fcfcfa}
+.ref summary{cursor:pointer;color:var(--muted);font-size:.92rem;font-weight:600}
+.ref p{margin:6px 0;font-size:.92rem;color:var(--muted)}
+.plane{width:100%;max-width:460px;display:block;margin:8px auto;background:#fff;border:1px solid var(--line);border-radius:12px}
+.pill{display:inline-block;padding:7px 12px;border-radius:999px;border:2px solid var(--line);background:#fff;font-weight:700;cursor:pointer;font:inherit;margin:3px}
+.pill.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.reveal{font:inherit;font-weight:700;font-size:.92rem;padding:7px 12px;border-radius:10px;border:1px solid var(--accent);background:#fff;color:var(--accent);cursor:pointer;margin-top:6px}
+.ans{margin-top:8px;padding:10px 12px;border-radius:10px;background:#f3f1ea;font-size:.95rem}
+.ans[hidden]{display:none}
+.item{padding:10px 0;border-bottom:1px solid var(--line)}
+.item:last-child{border-bottom:0}
+footer{margin-top:20px}
+.pane{background:#fbf7ee;border:1px solid #e4dccb;border-radius:18px;padding:16px;margin:16px 0;box-shadow:0 2px 10px rgba(60,40,110,.06)}
+.pane-bt{border-color:#d8ccb3;background:#fbf7ee}
+.pane-h{font-size:13px;font-weight:800;letter-spacing:.6px;text-transform:uppercase;color:#1d2640;margin:0 0 10px}
+.jump{display:flex;gap:10px;margin:6px 0 14px;flex-wrap:wrap}
+.jump a{text-decoration:none;font-weight:700;color:#1d2640;background:#fff;border:1.5px solid #c9d0df;padding:8px 14px;border-radius:999px}
+</style>
+<link rel="stylesheet" href="../css/site.css">
+
+</head>
+<body>
+<div class="wrap" id="top">
+<nav class="topnav" aria-label="Điều hướng"><a href="../index.html">⌂ Trang chủ</a><a href="../index.html#lop1">← Lớp 1 tập 1</a><a href="../index.html#lop1t2">← Lớp 1 tập 2</a></nav>
+<h1>Toán 1 — Bài 33. Luyện tập chung</h1>
+<p class="muted">Theo SGK Toán 1, Kết nối tri thức, tập hai, từ trang 64. Chủ đề 8 · Phép cộng, phép trừ (không nhớ) trong phạm vi 100.</p>
+<div class="pane pane-bt" id="bt"><div class="pane-h">Phần 2 — Giải Bài Tập</div>
+<section class="step"><div class="chain" id="cq33a"></div></section>
+<a class="totop" href="#top">↑ Về đầu trang</a>
+<section class="step"><div class="chain" id="cq33b"></div></section>
+<a class="totop" href="#top">↑ Về đầu trang</a>
+<section class="step"><div class="chain" id="cq33c"></div></section>
+<a class="totop" href="#top">↑ Về đầu trang</a>
+<section class="step"><div class="chain" id="cq33d"></div></section>
+<a class="totop" href="#top">↑ Về đầu trang</a>
+<section class="step"><div class="chain" id="cq33e"></div></section>
+<a class="totop" href="#top">↑ Về đầu trang</a>
+<section class="step"><div class="chain" id="cq33f"></div></section>
+<a class="totop" href="#top">↑ Về đầu trang</a>
+<section class="step"><div class="chain" id="cq33g"></div></section>
+<a class="totop" href="#top">↑ Về đầu trang</a>
+<section class="step"><div class="chain" id="cq33h"></div></section>
+<a class="totop" href="#top">↑ Về đầu trang</a>
+<section class="step"><div class="chain" id="cq33i"></div></section>
+<a class="totop" href="#top">↑ Về đầu trang</a>
+<section class="step"><div class="chain" id="cq33j"></div></section>
+<a class="totop" href="#top">↑ Về đầu trang</a>
+<section class="step"><div class="chain" id="cq33k"></div></section>
+<a class="totop" href="#top">↑ Về đầu trang</a>
+<section class="step"><div class="chain" id="cq33l"></div></section>
+<a class="totop" href="#top">↑ Về đầu trang</a>
+<section class="step"><div class="chain" id="cq33m"></div></section>
+<a class="totop" href="#top">↑ Về đầu trang</a>
+<section class="step"><div class="chain" id="cq33n"></div></section>
+<a class="totop" href="#top">↑ Về đầu trang</a>
+<section class="step"><div class="chain" id="cq33o"></div></section>
+<a class="totop" href="#top">↑ Về đầu trang</a>
+<section class="step"><div class="chain" id="cq33p"></div></section>
+<a class="totop" href="#top">↑ Về đầu trang</a>
+<section class="step"><div class="chain" id="cq33q"></div></section>
+<a class="totop" href="#top">↑ Về đầu trang</a>
+</div>
+<script src="../js/chain.js"></script>
+<script>
+mountChain('cq33a',{"title": "Luyện tập 1 (trang 64): Tính", "problem": "<img src=\"img/tap2-luyentap1a-trang64.png\" alt=\"Tính 20 + 5, 36 + 1, 57 − 40, 74 − 24\" style=\"max-width:100%;height:auto;border-radius:10px;margin:8px 0\"><img src=\"img/tap2-luyentap1b-trang64.png\" alt=\"Tính nhẩm 20 + 30, 40 + 10, 70 − 20, 90 − 40\" style=\"max-width:100%;height:auto;border-radius:10px;margin:8px 0\">", "steps": [{"type": "num", "q": "20 + 5 = ?", "ans": 25, "ph": "Nhập số", "hint": "Cộng 20 với 5.", "show": "20 + 5 = 25."}, {"type": "num", "q": "36 + 1 = ?", "ans": 37, "ph": "Nhập số", "hint": "Cộng 36 với 1.", "show": "36 + 1 = 37."}, {"type": "num", "q": "57 − 40 = ?", "ans": 17, "ph": "Nhập số", "hint": "Trừ 40 cho 57.", "show": "57 − 40 = 17."}, {"type": "num", "q": "74 − 24 = ?", "ans": 50, "ph": "Nhập số", "hint": "Trừ 24 cho 74.", "show": "74 − 24 = 50."}, {"type": "num", "q": "20 + 30 = ?", "ans": 50, "ph": "Nhập số", "hint": "Tính nhẩm theo chục.", "show": "20 + 30 = 50."}, {"type": "num", "q": "40 + 10 = ?", "ans": 50, "ph": "Nhập số", "hint": "Tính nhẩm theo chục.", "show": "40 + 10 = 50."}, {"type": "num", "q": "70 − 20 = ?", "ans": 50, "ph": "Nhập số", "hint": "Tính nhẩm theo chục.", "show": "70 − 20 = 50."}, {"type": "num", "q": "90 − 40 = ?", "ans": 50, "ph": "Nhập số", "hint": "Tính nhẩm theo chục.", "show": "90 − 40 = 50."}], "solution": "a) 25; 37; 17; 50. b) 50; 50; 50; 50."});
+</script>
+<script>
+mountChain('cq33b',{"title": "Luyện tập 2 (trang 64): Số bước chân của Mai, Việt và Rô-bốt", "problem": "<img src=\"img/tap2-luyentap2-trang64.png\" alt=\"Ba đường nhảy của Mai, Việt và Rô-bốt tới các cột cầu; các đoạn có 10, 5 và 4 bước\" style=\"max-width:100%;height:auto;border-radius:10px;margin:8px 0\">", "steps": [{"type": "num", "q": "Mai nhảy đến cột thứ nhất. Mai cần bao nhiêu bước chân?", "ans": 10, "ph": "Nhập số", "hint": "Đếm bước của đoạn đầu.", "show": "Mai: 10 bước."}, {"type": "num", "q": "Việt nhảy đến cột thứ hai. Việt cần bao nhiêu bước chân?", "ans": 15, "ph": "Nhập số", "hint": "Cộng 10 với 5.", "show": "Việt: 10 + 5 = 15 bước."}, {"type": "num", "q": "Rô-bốt nhảy đến cột thứ ba. Rô-bốt cần bao nhiêu bước chân?", "ans": 19, "ph": "Nhập số", "hint": "Cộng 10, 5 và 4.", "show": "Rô-bốt: 10 + 5 + 4 = 19 bước."}], "solution": "Mai 10 bước; Việt 15 bước; Rô-bốt 19 bước."});
+</script>
+<script>
+mountChain('cq33c',{"title": "Luyện tập 4 (trang 65): Xếp lại các đốt tre thành phép tính đúng", "problem": "<img src=\"img/tap2-luyentap4-trang65.png\" alt=\"Các đốt tre ghi 9, 8, −, 7, 3, =, 5, 2 nằm trên cát\" style=\"max-width:100%;height:auto;border-radius:10px;margin:8px 0\">", "steps": [{"type": "mcq", "q": "Phải đổi chỗ hai đốt tre nào để có phép tính đúng?", "opts": ["5 và 2", "9 và 8", "7 và 3"], "ans": 0, "hint": "Thử 98 − 73 bằng bao nhiêu.", "show": "Đổi chỗ 5 và 2: 98 − 73 = 25."}], "solution": "Đổi chỗ đốt 5 và đốt 2: 98 − 73 = 25."});
+</script>
+<script>
+mountChain('cq33d',{"title": "Luyện tập 1 (trang 66): Đặt tính rồi tính", "problem": "<img src=\"img/tap2-luyentap1-trang66.png\" alt=\"Các phép tính 23 + 5, 67 + 2, 48 − 3, 95 − 41\" style=\"max-width:100%;height:auto;border-radius:10px;margin:8px 0\">", "steps": [{"type": "num", "q": "23 + 5 = ?", "ans": 28, "ph": "Nhập số", "hint": "Cộng 23 với 5.", "show": "23 + 5 = 28."}, {"type": "num", "q": "67 + 2 = ?", "ans": 69, "ph": "Nhập số", "hint": "Cộng 67 với 2.", "show": "67 + 2 = 69."}, {"type": "num", "q": "48 − 3 = ?", "ans": 45, "ph": "Nhập số", "hint": "Trừ 48 cho 3.", "show": "48 − 3 = 45."}, {"type": "num", "q": "95 − 41 = ?", "ans": 54, "ph": "Nhập số", "hint": "Trừ 95 cho 41.", "show": "95 − 41 = 54."}], "solution": "28; 69; 45; 54."});
+</script>
+<script>
+mountChain('cq33e',{"title": "Luyện tập 2 (trang 66): Điền số vào các đám mây", "problem": "<img src=\"img/tap2-luyentap2-trang66.png\" alt=\"Hai dãy đám mây: 37 cộng 12 rồi trừ 23; và 37 trừ 23 rồi cộng 12\" style=\"max-width:100%;height:auto;border-radius:10px;margin:8px 0\">", "steps": [{"type": "num", "q": "37 + 12 = ?", "ans": 49, "ph": "Nhập số", "hint": "Cộng 37 với 12.", "show": "37 + 12 = 49."}, {"type": "num", "q": "49 − 23 = ?", "ans": 26, "ph": "Nhập số", "hint": "Trừ 49 cho 23.", "show": "49 − 23 = 26."}, {"type": "num", "q": "37 − 23 = ?", "ans": 14, "ph": "Nhập số", "hint": "Trừ 37 cho 23.", "show": "37 − 23 = 14."}, {"type": "num", "q": "14 + 12 = ?", "ans": 26, "ph": "Nhập số", "hint": "Cộng 14 với 12.", "show": "14 + 12 = 26."}], "solution": "Hàng 1: 49, 26. Hàng 2: 14, 26."});
+</script>
+<script>
+mountChain('cq33f',{"title": "Luyện tập 3 (trang 66): Số ở ô ? là bao nhiêu?", "problem": "<img src=\"img/tap2-luyentap3-trang66.png\" alt=\"Ba hình ghép có phép tính với các ô ?\" style=\"max-width:100%;height:auto;border-radius:10px;margin:8px 0\">", "steps": [{"type": "num", "q": "Hình 1: 12 + ? = 36. Số ở ô ? là bao nhiêu?", "ans": 4, "ph": "Nhập số", "hint": "Lấy 36 trừ 12.", "show": "12 + 24 = 36, nên ô ? là 4."}, {"type": "num", "q": "Hình 2: 43 + ?? = 56. Chữ số hàng chục ở ô ? thứ nhất là bao nhiêu?", "ans": 1, "ph": "Nhập số", "hint": "Lấy 56 trừ 43 được 13.", "show": "43 + 13 = 56."}, {"type": "num", "q": "Hình 2: 43 + ?? = 56. Chữ số hàng đơn vị ở ô ? thứ hai là bao nhiêu?", "ans": 3, "ph": "Nhập số", "hint": "Lấy 56 trừ 43 được 13.", "show": "43 + 13 = 56."}, {"type": "num", "q": "Hình 3: 68 − 21 = 47. Ô ? hàng trên bên phải là bao nhiêu?", "ans": 8, "ph": "Nhập số", "hint": "Đơn vị: 8 − 1 = 7, chục: 6 − 2 = 4.", "show": "68 − 21 = 47."}, {"type": "num", "q": "Hình 3: 68 − 21 = 47. Ô ? hàng giữa bên trái là bao nhiêu?", "ans": 2, "ph": "Nhập số", "hint": "Chục: 6 − 2 = 4.", "show": "68 − 21 = 47."}], "solution": "Hình 1: 4. Hình 2: 1 và 3. Hình 3: 8 và 2."});
+</script>
+<script>
+mountChain('cq33g',{"title": "Luyện tập 4 (trang 66): Còn lại bao nhiêu quả thị?", "problem": "<img src=\"img/tap2-luyentap4-trang66.png\" alt=\"Cây thị có nhiều quả, gió làm rụng quả, một bạn rô-bốt đang đỡ quả\" style=\"max-width:100%;height:auto;border-radius:10px;margin:8px 0\">", "steps": [{"type": "num", "q": "Trên cây thị có 74 quả. Gió làm rụng 21 quả. Hỏi trên cây còn lại bao nhiêu quả thị?", "ans": 53, "ph": "Nhập số", "hint": "Lấy 74 trừ 21.", "show": "74 − 21 = 53."}], "solution": "74 − 21 = 53. Trên cây còn 53 quả thị."});
+</script>
+<script>
+mountChain('cq33h',{"title": "Luyện tập 5 (trang 67): Nhà ai gần nhà Dế Mèn nhất?", "problem": "<img src=\"img/tap2-luyentap5-trang67.png\" alt=\"Bản đồ đường đi của Dế Mèn tới các nhà: Dế Trũi, Châu Chấu Voi, Xén Tóc, qua ao\" style=\"max-width:100%;height:auto;border-radius:10px;margin:8px 0\">", "steps": [{"type": "mcq", "q": "Nhà ai gần nhà Dế Mèn nhất?", "opts": ["Dế Trũi", "Châu Chấu Voi", "Xén Tóc"], "ans": 0, "hint": "Đường từ Dế Mèn đến Dế Trũi có số bước ngắn nhất.", "show": "Dế Trũi gần nhất (28 bước)."}], "solution": "Nhà Dế Trũi gần nhất."});
+</script>
+<script>
+mountChain('cq33i',{"title": "Luyện tập 1 (trang 68): Đặt tính rồi tính", "problem": "<img src=\"img/tap2-luyentap1-trang68.png\" alt=\"Các phép tính 31 + 7, 23 + 64, 86 − 15, 95 − 3\" style=\"max-width:100%;height:auto;border-radius:10px;margin:8px 0\">", "steps": [{"type": "num", "q": "31 + 7 = ?", "ans": 38, "ph": "Nhập số", "hint": "Cộng 31 với 7.", "show": "31 + 7 = 38."}, {"type": "num", "q": "23 + 64 = ?", "ans": 87, "ph": "Nhập số", "hint": "Cộng 23 với 64.", "show": "23 + 64 = 87."}, {"type": "num", "q": "86 − 15 = ?", "ans": 71, "ph": "Nhập số", "hint": "Trừ 86 cho 15.", "show": "86 − 15 = 71."}, {"type": "num", "q": "95 − 3 = ?", "ans": 92, "ph": "Nhập số", "hint": "Trừ 95 cho 3.", "show": "95 − 3 = 92."}], "solution": "38; 87; 71; 92."});
+</script>
+<script>
+mountChain('cq33j',{"title": "Luyện tập 2 (trang 68): Ngày thứ hai tráng sĩ uống bao nhiêu bầu nước?", "problem": "<img src=\"img/tap2-luyentap2-trang68.png\" alt=\"Tráng sĩ đứng cạnh đống rơm, ngựa và các bầu nước\" style=\"max-width:100%;height:auto;border-radius:10px;margin:8px 0\">", "steps": [{"type": "num", "q": "Trong hai ngày tráng sĩ uống hết 49 bầu. Ngày thứ nhất uống 25 bầu. Ngày thứ hai uống bao nhiêu bầu?", "ans": 24, "ph": "Nhập số", "hint": "Lấy 49 trừ 25.", "show": "49 − 25 = 24."}], "solution": "49 − 25 = 24. Ngày thứ hai uống 24 bầu."});
+</script>
+<script>
+mountChain('cq33k',{"title": "Luyện tập 3 (trang 68): Số ở các viên gạch", "problem": "<img src=\"img/tap2-luyentap3-trang68.png\" alt=\"Kim tự tháp gạch, mỗi viên bằng tổng hai viên ở dưới\" style=\"max-width:100%;height:auto;border-radius:10px;margin:8px 0\">", "steps": [{"type": "num", "q": "Viên gạch có ? ở hàng 2, bên phải là bao nhiêu? (12 + 10)", "ans": 22, "ph": "Nhập số", "hint": "Cộng 12 với 10.", "show": "12 + 10 = 22."}, {"type": "num", "q": "Viên gạch có ? ở hàng 3, bên phải là bao nhiêu? (23 + 22)", "ans": 45, "ph": "Nhập số", "hint": "Cộng 23 với 22.", "show": "23 + 22 = 45."}, {"type": "num", "q": "Viên gạch có ? ở trên cùng là bao nhiêu? (44 + 45)", "ans": 89, "ph": "Nhập số", "hint": "Cộng 44 với 45.", "show": "44 + 45 = 89."}], "solution": "22; 45; 89."});
+</script>
+<script>
+mountChain('cq33l',{"title": "Luyện tập 4 (trang 69): Tính các phép tính trên đường đua", "problem": "<img src=\"img/tap2-luyentap4-trang69.png\" alt=\"Đường đua có các phép tính 23 + 15, 47 − 11, 30 + 40, 61 + 3, 40 + 5, 64 − 20, 14 + 5, 20 + 70\" style=\"max-width:100%;height:auto;border-radius:10px;margin:8px 0\">", "steps": [{"type": "num", "q": "23 + 15 = ?", "ans": 38, "ph": "Nhập số", "hint": "Cộng 23 với 15.", "show": "23 + 15 = 38."}, {"type": "num", "q": "47 − 11 = ?", "ans": 36, "ph": "Nhập số", "hint": "Trừ 47 cho 11.", "show": "47 − 11 = 36."}, {"type": "num", "q": "30 + 40 = ?", "ans": 70, "ph": "Nhập số", "hint": "Cộng 30 với 40.", "show": "30 + 40 = 70."}, {"type": "num", "q": "61 + 3 = ?", "ans": 64, "ph": "Nhập số", "hint": "Cộng 61 với 3.", "show": "61 + 3 = 64."}, {"type": "num", "q": "40 + 5 = ?", "ans": 45, "ph": "Nhập số", "hint": "Cộng 40 với 5.", "show": "40 + 5 = 45."}, {"type": "num", "q": "64 − 20 = ?", "ans": 44, "ph": "Nhập số", "hint": "Trừ 64 cho 20.", "show": "64 − 20 = 44."}, {"type": "num", "q": "14 + 5 = ?", "ans": 19, "ph": "Nhập số", "hint": "Cộng 14 với 5.", "show": "14 + 5 = 19."}, {"type": "num", "q": "20 + 70 = ?", "ans": 90, "ph": "Nhập số", "hint": "Cộng 20 với 70.", "show": "20 + 70 = 90."}], "solution": "38; 36; 70; 64; 45; 44; 19; 90."});
+</script>
+<script>
+mountChain('cq33m',{"title": "Luyện tập 1 (trang 70): Tính", "problem": "<img src=\"img/tap2-luyentap1-trang70.png\" alt=\"Các phép tính 25 + 40, 41 + 8, 99 − 9, 65 − 62\" style=\"max-width:100%;height:auto;border-radius:10px;margin:8px 0\">", "steps": [{"type": "num", "q": "25 + 40 = ?", "ans": 65, "ph": "Nhập số", "hint": "Cộng 25 với 40.", "show": "25 + 40 = 65."}, {"type": "num", "q": "41 + 8 = ?", "ans": 49, "ph": "Nhập số", "hint": "Cộng 41 với 8.", "show": "41 + 8 = 49."}, {"type": "num", "q": "99 − 9 = ?", "ans": 90, "ph": "Nhập số", "hint": "Trừ 99 cho 9.", "show": "99 − 9 = 90."}, {"type": "num", "q": "65 − 62 = ?", "ans": 3, "ph": "Nhập số", "hint": "Trừ 65 cho 62.", "show": "65 − 62 = 3."}], "solution": "65; 49; 90; 3."});
+</script>
+<script>
+mountChain('cq33n',{"title": "Luyện tập 2 (trang 70): Số ở các ô ?", "problem": "<img src=\"img/tap2-luyentap2-trang70.png\" alt=\"Ba hình ghép với các phép cộng và trừ có ô ?\" style=\"max-width:100%;height:auto;border-radius:10px;margin:8px 0\">", "steps": [{"type": "num", "q": "Hình 1: 18 + ?? = 68. Chữ số hàng chục ở ô ? thứ nhất là bao nhiêu?", "ans": 5, "ph": "Nhập số", "hint": "68 − 18 = 50.", "show": "18 + 50 = 68."}, {"type": "num", "q": "Hình 1: 18 + ?? = 68. Chữ số hàng đơn vị ở ô ? thứ hai là bao nhiêu?", "ans": 0, "ph": "Nhập số", "hint": "68 − 18 = 50.", "show": "18 + 50 = 68."}, {"type": "num", "q": "Hình 2: 40 − ?? = 30. Chữ số hàng chục ở ô ? thứ nhất là bao nhiêu?", "ans": 1, "ph": "Nhập số", "hint": "40 − 30 = 10.", "show": "40 − 10 = 30."}, {"type": "num", "q": "Hình 2: 40 − ?? = 30. Chữ số hàng đơn vị ở ô ? thứ hai là bao nhiêu?", "ans": 0, "ph": "Nhập số", "hint": "40 − 30 = 10.", "show": "40 − 10 = 30."}, {"type": "num", "q": "Hình 3: 35 + ?? = 68. Chữ số hàng chục ở ô ? thứ nhất là bao nhiêu?", "ans": 3, "ph": "Nhập số", "hint": "68 − 35 = 33.", "show": "35 + 33 = 68."}, {"type": "num", "q": "Hình 3: 35 + ?? = 68. Chữ số hàng đơn vị ở ô ? thứ hai là bao nhiêu?", "ans": 3, "ph": "Nhập số", "hint": "68 − 35 = 33.", "show": "35 + 33 = 68."}], "solution": "Hình 1: 5 và 0. Hình 2: 1 và 0. Hình 3: 3 và 3."});
+</script>
+<script>
+mountChain('cq33o',{"title": "Luyện tập 3 (trang 70): Trong túi màu đỏ có bao nhiêu quả thông?", "problem": "<img src=\"img/tap2-luyentap3-trang70.png\" alt=\"Cân thăng bằng: túi đỏ ở bên trái, hai túi 45 và 33 ở bên phải\" style=\"max-width:100%;height:auto;border-radius:10px;margin:8px 0\">", "steps": [{"type": "num", "q": "Túi màu đỏ có bao nhiêu quả thông?", "ans": 78, "ph": "Nhập số", "hint": "Cộng 45 với 33.", "show": "45 + 33 = 78."}], "solution": "45 + 33 = 78. Túi đỏ có 78 quả thông."});
+</script>
+<script>
+mountChain('cq33p',{"title": "Luyện tập 4 (trang 71): Tính", "problem": "<img src=\"img/tap2-luyentap4-trang71.png\" alt=\"Các phép tính 20 + 40 + 1, 15 − 2 − 1, 40 + 15 + 2\" style=\"max-width:100%;height:auto;border-radius:10px;margin:8px 0\">", "steps": [{"type": "num", "q": "a) 20 + 40 + 1 = ?", "ans": 61, "ph": "Nhập số", "hint": "Cộng lần lượt.", "show": "20 + 40 + 1 = 61."}, {"type": "num", "q": "b) 15 − 2 − 1 = ?", "ans": 12, "ph": "Nhập số", "hint": "Trừ lần lượt.", "show": "15 − 2 − 1 = 12."}, {"type": "num", "q": "c) 40 + 15 + 2 = ?", "ans": 57, "ph": "Nhập số", "hint": "Cộng lần lượt.", "show": "40 + 15 + 2 = 57."}], "solution": "a) 61. b) 12. c) 57."});
+</script>
+<script>
+mountChain('cq33q',{"title": "Luyện tập 5 (trang 71): Trên ga có bao nhiêu toa?", "problem": "<img src=\"img/tap2-luyentap5-trang71.png\" alt=\"Nhà ga có ba đoàn tàu, đoàn A và B màu đỏ và xanh, đoàn C màu cam\" style=\"max-width:100%;height:auto;border-radius:10px;margin:8px 0\">", "steps": [{"type": "num", "q": "Đoàn tàu A có 10 toa, đoàn B có 12 toa. Cả hai đoàn có bao nhiêu toa?", "ans": 22, "ph": "Nhập số", "hint": "Cộng 10 với 12.", "show": "10 + 12 = 22."}, {"type": "num", "q": "Đoàn tàu C có 15 toa, trong đó có 3 toa chở hàng. Đoàn C có bao nhiêu toa chở khách?", "ans": 12, "ph": "Nhập số", "hint": "Lấy 15 trừ 3.", "show": "15 − 3 = 12."}], "solution": "a) 22. b) 12."});
+</script>
+<footer class="muted">Bài giảng Toán SGK · Lớp 1 · Chủ đề 8</footer>
+</div>
+</body>
+</html>
