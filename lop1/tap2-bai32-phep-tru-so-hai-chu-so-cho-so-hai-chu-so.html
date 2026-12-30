@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Toán 1 — Bài 32. Phép trừ số có hai chữ số cho số có hai chữ số · Bài giảng Toán SGK</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#fbf7ee; --card:#fff; --ink:#1d2640; --muted:#6b6456; --line:#e3e0d7;
+  --accent:#1d2640; --accent-bg:#f3ecdc;
+  --T:#1d2640; --Tbg:#ece4d2; --F:#b4432a; --Fbg:#f6e3dc; --warn:#8a5a2b; --warnbg:#f3ecdc;
+  --font:"Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);line-height:1.55}
+.wrap{max-width:900px;margin:0 auto;padding:18px 14px 56px}
+h1{font-size:clamp(1.5rem,4vw,2.1rem);margin:4px 0 2px;font-weight:800}
+.sub{color:var(--muted);margin:0 0 14px}
+section.step{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;margin:16px 0}
+.step-h{display:flex;align-items:center;gap:12px;margin-bottom:8px}
+.num{flex:0 0 auto;width:38px;height:38px;border-radius:50%;background:var(--accent);color:#fff;font-weight:800;display:grid;place-items:center}
+.step-h h2{margin:0;font-size:1.15rem}
+.def{background:#faf9f5;border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:8px 0}
+.def b{color:var(--accent)}
+.hook{background:var(--accent-bg);border-left:4px solid var(--accent);padding:8px 12px;border-radius:0 10px 10px 0;margin:10px 0;font-size:.96rem}
+.trap{background:var(--warnbg);border-left:4px solid var(--warn);padding:8px 12px;border-radius:0 10px 10px 0;margin:10px 0;font-size:.96rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:10px 0}
+.btn{font:inherit;font-weight:700;padding:9px 14px;border-radius:12px;border:2px solid var(--line);background:#fff;cursor:pointer}
+.btn.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn:focus-visible,input[type=range]:focus-visible{outline:3px solid #b8c3d9;outline-offset:2px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media (max-width:560px){.grid2{grid-template-columns:1fr}}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px}
+.sym{font-family:"Cambria Math","STIX Two Math",serif;font-size:1.06em}
+.muted{color:var(--muted);font-size:.92rem}
+.lamp{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;font-weight:800}
+.lamp.T{background:var(--Tbg);color:var(--T)}
+.lamp.F{background:var(--Fbg);color:var(--F)}
+.lamp i{width:12px;height:12px;border-radius:50%;background:currentColor;display:inline-block}
+.verdict{min-height:2.4em;padding:10px 12px;border-radius:10px;background:#f3f1ea;font-size:.96rem;margin-top:8px}
+input[type=range]{width:100%;accent-color:var(--accent)}
+.big{font-size:1.6rem;font-weight:800;font-variant-numeric:tabular-nums}
+.ref{margin-top:10px;border:1px dashed var(--line);border-radius:12px;padding:8px 12px;background:#fcfcfa}
+.ref summary{cursor:pointer;color:var(--muted);font-size:.92rem;font-weight:600}
+.ref p{margin:6px 0;font-size:.92rem;color:var(--muted)}
+.plane{width:100%;max-width:460px;display:block;margin:8px auto;background:#fff;border:1px solid var(--line);border-radius:12px}
+.pill{display:inline-block;padding:7px 12px;border-radius:999px;border:2px solid var(--line);background:#fff;font-weight:700;cursor:pointer;font:inherit;margin:3px}
+.pill.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.reveal{font:inherit;font-weight:700;font-size:.92rem;padding:7px 12px;border-radius:10px;border:1px solid var(--accent);background:#fff;color:var(--accent);cursor:pointer;margin-top:6px}
+.ans{margin-top:8px;padding:10px 12px;border-radius:10px;background:#f3f1ea;font-size:.95rem}
+.ans[hidden]{display:none}
+.item{padding:10px 0;border-bottom:1px solid var(--line)}
+.item:last-child{border-bottom:0}
+footer{margin-top:20px}
+.pane{background:#fbf7ee;border:1px solid #e4dccb;border-radius:18px;padding:16px;margin:16px 0;box-shadow:0 2px 10px rgba(60,40,110,.06)}
+.pane-bt{border-color:#d8ccb3;background:#fbf7ee}
+.pane-h{font-size:13px;font-weight:800;letter-spacing:.6px;text-transform:uppercase;color:#1d2640;margin:0 0 10px}
+.jump{display:flex;gap:10px;margin:6px 0 14px;flex-wrap:wrap}
+.jump a{text-decoration:none;font-weight:700;color:#1d2640;background:#fff;border:1.5px solid #c9d0df;padding:8px 14px;border-radius:999px}
+</style>
+<link rel="stylesheet" href="../css/site.css">
+
+</head>
+<body>
+<div class="wrap" id="top">
+<nav class="topnav" aria-label="Điều hướng"><a href="../index.html">⌂ Trang chủ</a><a href="../index.html#lop1">← Lớp 1 tập 1</a><a href="../index.html#lop1t2">← Lớp 1 tập 2</a></nav>
+<h1>Toán 1 — Bài 32. Phép trừ số có hai chữ số cho số có hai chữ số</h1>
+<p class="muted">Theo SGK Toán 1, Kết nối tri thức, tập hai, từ trang 58. Chủ đề 8 · Phép cộng, phép trừ (không nhớ) trong phạm vi 100.</p>
+<div class="pane pane-bt" id="bt"><div class="pane-h">Phần 2 — Giải Bài Tập</div>
+<section class="step"><div class="chain" id="cq32a"></div></section>
+<a class="totop" href="#top">↑ Về đầu trang</a>
+<section class="step"><div class="chain" id="cq32b"></div></section>
+<a class="totop" href="#top">↑ Về đầu trang</a>
+<section class="step"><div class="chain" id="cq32c"></div></section>
+<a class="totop" href="#top">↑ Về đầu trang</a>
+<section class="step"><div class="chain" id="cq32d"></div></section>
+<a class="totop" href="#top">↑ Về đầu trang</a>
+<section class="step"><div class="chain" id="cq32e"></div></section>
+<a class="totop" href="#top">↑ Về đầu trang</a>
+<section class="step"><div class="chain" id="cq32f"></div></section>
+<a class="totop" href="#top">↑ Về đầu trang</a>
+<section class="step"><div class="chain" id="cq32g"></div></section>
+<a class="totop" href="#top">↑ Về đầu trang</a>
+<section class="step"><div class="chain" id="cq32h"></div></section>
+<a class="totop" href="#top">↑ Về đầu trang</a>
+</div>
+<script src="../js/chain.js"></script>
+<script>
+mountChain('cq32a',{"title": "Luyện tập 1 (trang 60): Tính nhẩm (theo mẫu)", "problem": "<img src=\"img/tap2-luyentap1-trang60.png\" alt=\"Các phép tính 70 − 50, 90 − 70, 40 − 10, 80 − 10, 60 − 50, 90 − 20, 40 − 30, 70 − 30, 70 − 40\" style=\"max-width:100%;height:auto;border-radius:10px;margin:8px 0\">", "steps": [{"type": "num", "q": "70 − 50 = ?", "ans": 20, "ph": "Nhập số", "hint": "Tính nhẩm theo chục.", "show": "70 − 50 = 20."}, {"type": "num", "q": "90 − 70 = ?", "ans": 20, "ph": "Nhập số", "hint": "Tính nhẩm theo chục.", "show": "90 − 70 = 20."}, {"type": "num", "q": "40 − 10 = ?", "ans": 30, "ph": "Nhập số", "hint": "Tính nhẩm theo chục.", "show": "40 − 10 = 30."}, {"type": "num", "q": "80 − 10 = ?", "ans": 70, "ph": "Nhập số", "hint": "Tính nhẩm theo chục.", "show": "80 − 10 = 70."}, {"type": "num", "q": "60 − 50 = ?", "ans": 10, "ph": "Nhập số", "hint": "Tính nhẩm theo chục.", "show": "60 − 50 = 10."}, {"type": "num", "q": "90 − 20 = ?", "ans": 70, "ph": "Nhập số", "hint": "Tính nhẩm theo chục.", "show": "90 − 20 = 70."}, {"type": "num", "q": "40 − 30 = ?", "ans": 10, "ph": "Nhập số", "hint": "Tính nhẩm theo chục.", "show": "40 − 30 = 10."}, {"type": "num", "q": "70 − 30 = ?", "ans": 40, "ph": "Nhập số", "hint": "Tính nhẩm theo chục.", "show": "70 − 30 = 40."}, {"type": "num", "q": "70 − 40 = ?", "ans": 30, "ph": "Nhập số", "hint": "Tính nhẩm theo chục.", "show": "70 − 40 = 30."}], "solution": "a) 20; 20; 30. b) 70; 10; 70. c) 10; 40; 30."});
+</script>
+<script>
+mountChain('cq32b',{"title": "Luyện tập 2 (trang 60): Đặt tính rồi tính", "problem": "<img src=\"img/tap2-luyentap2-trang60.png\" alt=\"Các phép tính 92 − 72, 65 − 25, 86 − 64, 77 − 53\" style=\"max-width:100%;height:auto;border-radius:10px;margin:8px 0\">", "steps": [{"type": "num", "q": "92 − 72 = ?", "ans": 20, "ph": "Nhập số", "hint": "Trừ chục cho chục, đơn vị cho đơn vị.", "show": "92 − 72 = 20."}, {"type": "num", "q": "65 − 25 = ?", "ans": 40, "ph": "Nhập số", "hint": "Trừ chục cho chục, đơn vị cho đơn vị.", "show": "65 − 25 = 40."}, {"type": "num", "q": "86 − 64 = ?", "ans": 22, "ph": "Nhập số", "hint": "Trừ chục cho chục, đơn vị cho đơn vị.", "show": "86 − 64 = 22."}, {"type": "num", "q": "77 − 53 = ?", "ans": 24, "ph": "Nhập số", "hint": "Trừ chục cho chục, đơn vị cho đơn vị.", "show": "77 − 53 = 24."}], "solution": "20; 40; 22; 24."});
+</script>
+<script>
+mountChain('cq32c',{"title": "Luyện tập 3 (trang 60): Số ở ô ? là bao nhiêu?", "problem": "<img src=\"img/tap2-luyentap3-trang60.png\" alt=\"Robot có số 85, phép trừ 25 rồi trừ 20\" style=\"max-width:100%;height:auto;border-radius:10px;margin:8px 0\">", "steps": [{"type": "num", "q": "85 − 25 = ?", "ans": 60, "ph": "Nhập số", "hint": "Lấy 85 trừ 25.", "show": "85 − 25 = 60."}, {"type": "num", "q": "60 − 20 = ?", "ans": 40, "ph": "Nhập số", "hint": "Lấy kết quả vừa tìm trừ 20.", "show": "60 − 20 = 40."}], "solution": "60; 40."});
+</script>
+<script>
+mountChain('cq32d',{"title": "Luyện tập 3 (trang 61): Tìm số còn thiếu trong các phép trừ", "problem": "<img src=\"img/tap2-luyentap3-trang61.png\" alt=\"Bốn phép trừ có ô ? cần điền số\" style=\"max-width:100%;height:auto;border-radius:10px;margin:8px 0\">", "steps": [{"type": "num", "q": "Phép trừ 1: 5? − 24 = 35. Số ở ô ? là bao nhiêu?", "ans": 9, "ph": "Nhập số", "hint": "Units: ? − 4 = 5.", "show": "59 − 24 = 35."}, {"type": "num", "q": "Phép trừ 2: ?7 − 51 = 46. Số ở ô ? là bao nhiêu?", "ans": 9, "ph": "Nhập số", "hint": "Chục: ? − 5 = 4.", "show": "97 − 51 = 46."}, {"type": "num", "q": "Phép trừ 3: 68 − ?? = ?5. Số ở ô ? thứ nhất (số trừ) là bao nhiêu?", "ans": 3, "ph": "Nhập số", "hint": "Đơn vị: 8 − ? = 5.", "show": "68 − 23 = 45."}, {"type": "num", "q": "Phép trừ 3: 68 − ?? = ?5. Số ở ô ? thứ hai (kết quả) là bao nhiêu?", "ans": 4, "ph": "Nhập số", "hint": "Chục: 6 − 2 = 4.", "show": "68 − 23 = 45."}, {"type": "num", "q": "Phép trừ 4: 85 − ?? = 21. Số ở ô ? thứ nhất là bao nhiêu?", "ans": 6, "ph": "Nhập số", "hint": "Chục: 8 − ? = 2.", "show": "85 − 64 = 21."}, {"type": "num", "q": "Phép trừ 4: 85 − ?? = 21. Số ở ô ? thứ hai là bao nhiêu?", "ans": 4, "ph": "Nhập số", "hint": "Đơn vị: 5 − ? = 1.", "show": "85 − 64 = 21."}], "solution": "Phép 1: 9. Phép 2: 9. Phép 3: 23 và 45. Phép 4: 64."});
+</script>
+<script>
+mountChain('cq32e',{"title": "Luyện tập 4 (trang 61): Còn lại bao nhiêu viên gạch?", "problem": "<img src=\"img/tap2-luyentap4-trang61.png\" alt=\"Các rô-bốt đang xây tường bằng gạch\" style=\"max-width:100%;height:auto;border-radius:10px;margin:8px 0\">", "steps": [{"type": "num", "q": "Một đống gạch có 86 viên. Bạn Rô-bốt lấy đi 50 viên. Hỏi đống gạch còn lại bao nhiêu viên?", "ans": 36, "ph": "Nhập số", "hint": "Lấy 86 trừ 50.", "show": "86 − 50 = 36."}], "solution": "86 − 50 = 36. Đống gạch còn 36 viên."});
+</script>
+<script>
+mountChain('cq32f',{"title": "Luyện tập 1 (trang 62): Đặt tính rồi tính", "problem": "<img src=\"img/tap2-luyentap1-trang62.png\" alt=\"Các phép tính 47 + 20, 67 − 20, 67 − 47, 56 + 41, 97 − 56, 97 − 41\" style=\"max-width:100%;height:auto;border-radius:10px;margin:8px 0\">", "steps": [{"type": "num", "q": "47 + 20 = ?", "ans": 67, "ph": "Nhập số", "hint": "Cộng 47 với 20.", "show": "47 + 20 = 67."}, {"type": "num", "q": "67 − 20 = ?", "ans": 47, "ph": "Nhập số", "hint": "Trừ 67 cho 20.", "show": "67 − 20 = 47."}, {"type": "num", "q": "67 − 47 = ?", "ans": 20, "ph": "Nhập số", "hint": "Trừ 67 cho 47.", "show": "67 − 47 = 20."}, {"type": "num", "q": "56 + 41 = ?", "ans": 97, "ph": "Nhập số", "hint": "Cộng 56 với 41.", "show": "56 + 41 = 97."}, {"type": "num", "q": "97 − 56 = ?", "ans": 41, "ph": "Nhập số", "hint": "Trừ 97 cho 56.", "show": "97 − 56 = 41."}, {"type": "num", "q": "97 − 41 = ?", "ans": 56, "ph": "Nhập số", "hint": "Trừ 97 cho 41.", "show": "97 − 41 = 56."}], "solution": "a) 67; 47; 20. b) 97; 41; 56."});
+</script>
+<script>
+mountChain('cq32g',{"title": "Luyện tập 2 (trang 62): Bạn nào cầm thẻ có kết quả lớn nhất?", "problem": "<img src=\"img/tap2-luyentap2-trang62.png\" alt=\"Nam cầm thẻ 65 − 41, Mai cầm 89 − 60, Việt cầm 58 − 30, Rô-bốt cầm 67 − 36\" style=\"max-width:100%;height:auto;border-radius:10px;margin:8px 0\">", "steps": [{"type": "mcq", "q": "Bạn nào cầm thẻ có kết quả lớn nhất?", "opts": ["Nam", "Mai", "Việt", "Rô-bốt"], "ans": 3, "hint": "Tính từng phép trừ rồi so sánh.", "show": "67 − 36 = 31 là lớn nhất (Nam 24, Mai 29, Việt 28)."}], "solution": "Rô-bốt."});
+</script>
+<script>
+mountChain('cq32h',{"title": "Luyện tập 3 (trang 62): Bạn nào cao nhất, bạn nào thấp nhất?", "problem": "<img src=\"img/tap2-luyentap3-trang62.png\" alt=\"Ba rô-bốt A, B, C được đo chiều cao 87 cm, 97 cm, 91 cm\" style=\"max-width:100%;height:auto;border-radius:10px;margin:8px 0\">", "steps": [{"type": "mcq", "q": "Bạn nào cao nhất?", "opts": ["A", "B", "C"], "ans": 1, "hint": "So sánh các số đo chiều cao.", "show": "B cao 97 cm, cao nhất."}, {"type": "mcq", "q": "Bạn nào thấp nhất?", "opts": ["A", "B", "C"], "ans": 0, "hint": "So sánh các số đo chiều cao.", "show": "A cao 87 cm, thấp nhất."}], "solution": "Cao nhất: B. Thấp nhất: A."});
+</script>
+<footer class="muted">Bài giảng Toán SGK · Lớp 1 · Chủ đề 8</footer>
+</div>
+</body>
+</html>
